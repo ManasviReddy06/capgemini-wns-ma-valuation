@@ -1,0 +1,8 @@
+DCF {'beta': 1.0377034782608696, 'ke': 0.08843256060869564, 'wacc': 0.08489715576, 'pv_fcff': 695.8549037571045, 'pv_tv': 1787.3151297952152, 'bridge': 12.494257089972585, 'ev': 2483.1700335523196, 'equity': 2495.664290642292, 'price': 53.29039514148063, 'exit_price': 58.68120141437035} alternative share price 50.28397018997168 June proxy 53.22126507081999
+Central issuance over 4bn 0 cash floor misses 0
+Independent issuance over 4bn 0 cash floor misses 0
+Stress issuance over 4bn 0 cash floor misses 0
+Uniform issuance over 4bn 0 cash floor misses 0
+1232 Empty DataFrame
+Columns: [group, test, n, challenger_mean, original_mean, max_error, pass]
+Index: []

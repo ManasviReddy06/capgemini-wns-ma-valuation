@@ -1,0 +1,12 @@
+company,end,standard,currency,scale,opening,owner_movements,direct_equity,income,closing,source_id,locator
+Capgemini,2020-12-31,IFRS,EUR,1000000,4899,-2412,0,957,3444,CG20,PDF 222 consolidated retained earnings and other reserves
+Capgemini,2021-12-31,IFRS,EUR,1000000,3444,-368,0,1157,4233,CG21,PDF 243 consolidated retained earnings and other reserves
+Capgemini,2022-12-31,IFRS,EUR,1000000,4233,-428,-2,1547,5350,CG22,PDF 269 retained earnings and other reserves including IFRIC SaaS transition -2
+Capgemini,2023-12-31,IFRS,EUR,1000000,5350,-497,2,1663,6518,CG23,PDF 283 consolidated retained earnings and other reserves
+Capgemini,2024-12-31,IFRS,EUR,1000000,6518,-555,-75,1671,7559,CG24,PDF 385 consolidated retained earnings and other reserves
+WNS,2021-03-31,IFRS,USD,1000,586340,0,0,102617,688957,W23,Changes in equity / retained earnings
+WNS,2022-03-31,IFRS,USD,1000,688957,-2656,0,132101,818402,W23,Changes in equity / retained earnings
+WNS,2023-03-31,IFRS,USD,1000,818402,-4109,0,137308,951601,W23,Changes in equity / retained earnings
+WNS,2023-03-31,US_GAAP,USD,1000,844967,-4109,0,138422,979280,W25,Changes in equity / US GAAP comparative only
+WNS,2024-03-31,US_GAAP,USD,1000,979280,-92369,0,147477,1034388,W25,Changes in equity / cancellation -93005 plus 636 from reserves
+WNS,2025-03-31,US_GAAP,USD,1000,1034388,3462,0,170114,1207964,W25,Changes in equity / retained earnings

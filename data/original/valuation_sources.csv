@@ -1,0 +1,10 @@
+id,date,kind,locator,url
+T03,2025-07-03,market,July 3 par curve 10 Yr,https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value_month=202507&type=daily_treasury_yield_curve
+E17,2025-01-17,market,Data Update 2 January opening implied ERP,https://aswathdamodaran.blogspot.com/2025/01/data-update-2-for-2025-party-continued.html
+B25,2025-01,market,Industry Averages H24 H30 January archive,https://pages.stern.nyu.edu/~adamodar/pc/archives/betas24.xls
+M25,2025-01,market,Industry Averages D23 D29 January archive,https://pages.stern.nyu.edu/~adamodar/pc/archives/vebitda24.xls
+G24,2025-04-24,management forecast,Fiscal 2026 guidance,https://www.sec.gov/Archives/edgar/data/1356570/000119312525092158/d946724dex991.htm
+I10,2025-04-10,industry,Global Q1 BPO annual contract value,https://ir.isg-one.com/news-market-information/press-releases/news-details/2025/Global-IT-and-Business-Services-Market-Remained-Resilient-in-Q1-Despite-Heightened-Economic-Uncertainty-ISG-Index/default.aspx
+W25,2025-05-13,reported,10-K statement and note references in inputs,https://www.sec.gov/Archives/edgar/data/1356570/000119312525118506/d897405d10k.htm
+A07,2025-07-07,deal,Consideration per share,https://www.capgemini.com/gb-en/news/press-releases/capgemini-to-acquire-wns-to-create-a-global-leader-in-agentic-ai-powered-intelligent-operations/
+A,2025-07-07,analyst,Pre-release information vintage documented in valuation.md,

@@ -1,0 +1,35 @@
+# source|entity|period start|period end|basis|locator|metric=value[:unit]
+J|Capgemini|2026-01-01|2026-12-31|forecast normalized EPS before benefits|Acquisition of WNS|EPS26=4:pct
+J|Capgemini|2027-01-01|2027-12-31|forecast normalized EPS with benefits|Acquisition of WNS|EPS27=7:pct
+J|Capgemini|2025-01-01|2025-12-31|forecast constant currency|Outlook|JUL25_LOW=-1:pct JUL25_HIGH=1:pct
+D|Capgemini|2026-05-06|2026-05-06|general refinancing terms|Bond pricing|MAY_FACE=800 MAY_RATE=3.875:pct
+F|Capgemini|2025-01-01|2025-12-31|APM|Opening highlights|FY25_CC=3.4:pct
+W1|WNS|2025-04-01|2025-06-30|US GAAP|Highlights and operating income reconciliation|REV=353.8:USD EBIT=33.1:USD NI=21.8:USD DEAL_EXPENSE=2.2:USD
+W1|WNS|2025-04-01|2025-06-30|non-GAAP|Highlights and operating income reconciliation|REV_NET=339.9:USD ADJ_OP=61.1:USD
+WR|WNS|2025-10-17|2025-10-17|closing terms|Agreement terms|PRICE=76.50:USDshare HEADLINE=3.3:USDbn
+B|Capgemini|2025-09-18|2025-09-18|pricing|Opening terms by maturity|FACE27=1:EURbn FACE28=0.5:EURbn FACE31=1.25:EURbn FACE34=1.25:EURbn EURIBOR_SPREAD=0.30:pct COUPON28=2.50:pct COUPON31=3.125:pct COUPON34=3.50:pct
+A|WNS|2025-10-17|2025-10-17|IFRS provisional|Note 2 B takeover allocation|PAID=2874 INTANG0=6 PPE=74 LIQUID=106 CASH=84 BORROW=-215 PENSION=-21 TAX0=68 OTHER0=-32 NET0=70 GW0=2804
+A|WNS|2025-10-17|2025-12-31|IFRS contribution|Note 2 B contribution and incentive instruments|STUB_REV=272 STUB_NET=20 AWARD_BOOKED=6
+A|WNS|2025-01-01|2025-12-31|IFRS transaction|Note 2 B transaction financing and acquisition costs|FEES=37 REDEMPTION=-216
+A|WNS|2025-10-17|2025-10-17|IFRS award accounting|Note 2 B employee incentive instruments|ACCRUAL=35 AWARD_EST=64
+A|WNS|2025-10-17||forecast award accounting|Note 2 B employee incentive instruments through vesting|FUTURE_EXP=29
+A|Capgemini|2025-01-01|2025-12-31|IFRS|Note 2 B financing and Note 8|PROCEEDS=3963 INTEGRATION25=-39
+A|Capgemini|2025-09-25|2025-12-31|IFRS September bonds|Note 22 impact of bonds by maturity|EIR27=2.4:pct EIR28=2.7:pct EIR31=3.3:pct EIR34=3.7:pct INTEREST27=6 INTEREST28=4 INTEREST31=11 INTEREST34=12
+F|Capgemini|2025-01-01|2025-12-31|IFRS|Key figures|GROUP_REV25=22465 GROUP_OP25=2199 BASIC25=9.46:EURshare
+F|Capgemini|2025-01-01|2025-12-31|APM|Key figures|OM25=13.3:pct NORM25=12.95:EURshare
+F|Capgemini|2025-12-31|2025-12-31|APM|Net cash / (net debt)|NET_CASH25=-5306
+R|Capgemini|2026-01-01|2026-03-31|IFRS|Quarterly revenues|Q1_REV=5943
+H|Capgemini|2026-01-01|2026-06-30|IFRS|Key figures|H1_REV=12082 H1_OP=878 H1_BASIC=2.96:EURshare
+H|Capgemini|2026-01-01|2026-06-30|APM|Key figures|H1_OM=12.5:pct H1_NORM=5.29:EURshare H1_NORM_YOY=-11.9:pct H1_FCF=37
+H|Capgemini|2026-06-30|2026-06-30|APM|Net cash / (net debt)|NET_CASH_H1=-6454
+P|IBO|2026-01-01|2026-06-30|pipeline indicator|Slide 11 combined opportunity pipeline|PIPELINE=13.3:EURbn
+I|Capgemini|2026-01-01|2026-06-30|IFRS|Notes 7 and 8|INTEGRATION_H1=-37 INT_BORROW=-123 SEP_COUPONS=59 SEP_AMORT=3
+I|WNS|2025-10-17|2025-10-17|IFRS provisional revised June 2026|Note 10 takeover allocation|PAID1=2874 INTANG1=759 CUSTOMER=691 TECHNOLOGY=62 LIFE_C=14:years LIFE_T=3:years PROVISIONS=-79 TAX1=-128 PPA_DTL=-190 OTHER1=-122 NET1=458 GW1=2416
+T|Capgemini|2026-07-01|2026-09-30|IFRS|Quarterly revenue table|Q3_REV=6073
+T|Capgemini|2026-01-01|2026-09-30|IFRS|Quarterly revenue table|M9_REV=18155
+T|Capgemini|2026-01-01|2026-09-30|APM|Quarterly revenue table|M9_CC=11.4:pct
+Q|Capgemini|2025-01-01|2025-12-31|forecast constant currency|Outlook|FY25_LOW=2:pct FY25_HIGH=2.5:pct
+F|Capgemini|2026-01-01|2026-12-31|forecast constant currency|Outlook|FEB_LOW=6.5:pct FEB_HIGH=8.5:pct
+R|Capgemini|2026-01-01|2026-12-31|forecast constant currency|Outlook|APR_LOW=6.5:pct APR_HIGH=8.5:pct
+H|Capgemini|2026-01-01|2026-12-31|forecast constant currency|Outlook|JUL_LOW=8.5:pct JUL_HIGH=9:pct
+T|Capgemini|2026-01-01|2026-12-31|forecast group targets|Outlook|OCT_CC_LOW=9:pct OCT_CC_HIGH=9.5:pct OCT_MARGIN_LOW=13.6:pct OCT_MARGIN_HIGH=13.8:pct OCT_FCF_LOW=1.8:EURbn OCT_FCF_HIGH=1.9:EURbn

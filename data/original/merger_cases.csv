@@ -1,0 +1,15 @@
+driver,label,unit,Midpoint,Downside,Low,High,Zero,source
+salesrun,Exit revenue target,EURm,120,120,100,140,120,A07 range / midpoint calculated
+saverun,Exit cost saving target,EURm,60,60,50,70,60,A07 range / midpoint calculated
+salescap,Revenue captured,%,1,0.4,1,1,0,Analyst
+savecap,Cost captured,%,1,0.65,1,1,0,Analyst
+cm,EBIT contribution on new sales,%,0.30,0.20,0.30,0.30,0.30,Analyst
+coupon,New debt cash coupon,%,0.0375,0.0525,0.0375,0.0375,0.0375,Analyst
+intcost,Total integration expense,EURm,120,180,120,120,120,Analyst
+hurdle,Synergy discount rate,%,0.09,0.105,0.09,0.09,0.09,Analyst
+ramp1,End 2026 revenue ramp,%,0.30,0.10,0.30,0.30,0.30,Analyst
+ramp2,End 2027 revenue ramp,%,1,0.50,1,1,1,Analyst
+ramp3,End 2028 revenue ramp,%,1,0.85,1,1,1,Analyst
+cost1,End 2026 savings ramp,%,0.5,0.20,0.5,0.5,0.5,Analyst
+cost2,End 2027 savings ramp,%,1,0.65,1,1,1,Analyst
+cost3,End 2028 savings ramp,%,1,0.90,1,1,1,Analyst

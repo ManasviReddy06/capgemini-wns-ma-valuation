@@ -1,0 +1,11 @@
+id,date,description,locator,url
+A07,2025-07-07,Capgemini announcement,Opening terms / value creation / financing / outlook / footnotes 1 2 8,https://www.capgemini.com/gb-en/news/press-releases/capgemini-to-acquire-wns-to-create-a-global-leader-in-agentic-ai-powered-intelligent-operations/
+SEC,2025-07-07,WNS Form 8-K,Item 1.01 award treatment and closing conditions,https://www.sec.gov/Archives/edgar/data/1356570/000119312525155862/d98718d8k.htm
+AGR,2025-07-07,Transaction agreement exhibit 2.1,Section 3.2(a) June 30 capitalisation,https://www.sec.gov/Archives/edgar/data/1356570/000119312525155862/d98718dex21.htm
+QUOTE,2025-07-03,WNS historical NYSE prices,July 3 close in USD / historical vendor observation,https://chartexchange.com/symbol/nyse-wns/historical/
+FX,2025-07-04,ECB reference rate OJ C 2025/3613,4 July fixing USD for EUR 1,https://eur-lex.europa.eu/eli/C/2025/3613/oj/eng/pdf
+CG24,2025-03-21,Capgemini 2024 universal registration document,PDF 380-383 394-397 411 419 / consolidated statements notes 8 9 11 15 22,https://investors.capgemini.com/en/file/28667?download=1
+W25,2025-05-13,WNS Form 10-K,Financial statements / Note 11 lease cost / operating lease reconciliation,https://www.sec.gov/Archives/edgar/data/1356570/000119312525118506/d897405d10k.htm
+IFRS,2022,IFRS 3 business combinations,Sections 10-19 24 32 51-53 B56-B62,https://www.ifrs.org/content/dam/ifrs/publications/pdf-standards/english/2022/issued/part-a/ifrs-3-business-combinations.pdf?bypass=on
+P3,2025-07-07,Pre-announcement analyst vintage,Base forecast annualised by fraction / equity value / equity count,outputs/valuation/forecast.csv
+P2,2025-07-07,Historical data frozen before transaction,Phase 2 statement extract with native units,outputs/statements.csv

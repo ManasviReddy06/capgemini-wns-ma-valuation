@@ -1,0 +1,102 @@
+record_id,entity,metric,start,end,published,layer,kind,basis,standard,currency,unit,scale,value,status,source_id,locator,parents,rule,scenario
+POST_EPS26,Capgemini,EPS26,2026-01-01,2026-12-31,2025-07-30,post,management_forecast,forecast normalized EPS before benefits,Other,,percent,1,4,present,J,Acquisition of WNS,,,later outlook
+POST_EPS27,Capgemini,EPS27,2027-01-01,2027-12-31,2025-07-30,post,management_forecast,forecast normalized EPS with benefits,Other,,percent,1,7,present,J,Acquisition of WNS,,,later outlook
+POST_JUL25_LOW,Capgemini,JUL25_LOW,2025-01-01,2025-12-31,2025-07-30,post,management_forecast,forecast constant currency,Other,,percent,1,-1,present,J,Outlook,,,later outlook
+POST_JUL25_HIGH,Capgemini,JUL25_HIGH,2025-01-01,2025-12-31,2025-07-30,post,management_forecast,forecast constant currency,Other,,percent,1,1,present,J,Outlook,,,later outlook
+POST_MAY_FACE,Capgemini,MAY_FACE,2026-05-06,2026-05-06,2026-05-06,post,reported,general refinancing terms,Other,EUR,amount,1000000,800,present,D,Bond pricing,,,later disclosure
+POST_MAY_RATE,Capgemini,MAY_RATE,2026-05-06,2026-05-06,2026-05-06,post,reported,general refinancing terms,Other,,percent,1,3.875,present,D,Bond pricing,,,later disclosure
+POST_FY25_CC,Capgemini,FY25_CC,2025-01-01,2025-12-31,2026-02-13,post,reported,APM,Other,,percent,1,3.4,present,F,Opening highlights,,,later disclosure
+POST_REV,WNS,REV,2025-04-01,2025-06-30,2025-07-24,post,reported,US GAAP,US GAAP,USD,amount,1000000,353.8,present,W1,Highlights and operating income reconciliation,,,later disclosure
+POST_EBIT,WNS,EBIT,2025-04-01,2025-06-30,2025-07-24,post,reported,US GAAP,US GAAP,USD,amount,1000000,33.1,present,W1,Highlights and operating income reconciliation,,,later disclosure
+POST_NI,WNS,NI,2025-04-01,2025-06-30,2025-07-24,post,reported,US GAAP,US GAAP,USD,amount,1000000,21.8,present,W1,Highlights and operating income reconciliation,,,later disclosure
+POST_DEAL_EXPENSE,WNS,DEAL_EXPENSE,2025-04-01,2025-06-30,2025-07-24,post,reported,US GAAP,US GAAP,USD,amount,1000000,2.2,present,W1,Highlights and operating income reconciliation,,,later disclosure
+POST_REV_NET,WNS,REV_NET,2025-04-01,2025-06-30,2025-07-24,post,reported,non-GAAP,Other,USD,amount,1000000,339.9,present,W1,Highlights and operating income reconciliation,,,later disclosure
+POST_ADJ_OP,WNS,ADJ_OP,2025-04-01,2025-06-30,2025-07-24,post,reported,non-GAAP,Other,USD,amount,1000000,61.1,present,W1,Highlights and operating income reconciliation,,,later disclosure
+POST_PRICE,WNS,PRICE,2025-10-17,2025-10-17,2025-10-17,post,reported,closing terms,Other,USD,per share,1,76.50,present,WR,Agreement terms,,,later disclosure
+POST_HEADLINE,WNS,HEADLINE,2025-10-17,2025-10-17,2025-10-17,post,reported,closing terms,Other,USD,amount,1000000000,3.3,present,WR,Agreement terms,,,later disclosure
+POST_FACE27,Capgemini,FACE27,2025-09-18,2025-09-18,2025-09-18,post,reported,pricing,Other,EUR,amount,1000000000,1,present,B,Opening terms by maturity,,,later disclosure
+POST_FACE28,Capgemini,FACE28,2025-09-18,2025-09-18,2025-09-18,post,reported,pricing,Other,EUR,amount,1000000000,0.5,present,B,Opening terms by maturity,,,later disclosure
+POST_FACE31,Capgemini,FACE31,2025-09-18,2025-09-18,2025-09-18,post,reported,pricing,Other,EUR,amount,1000000000,1.25,present,B,Opening terms by maturity,,,later disclosure
+POST_FACE34,Capgemini,FACE34,2025-09-18,2025-09-18,2025-09-18,post,reported,pricing,Other,EUR,amount,1000000000,1.25,present,B,Opening terms by maturity,,,later disclosure
+POST_EURIBOR_SPREAD,Capgemini,EURIBOR_SPREAD,2025-09-18,2025-09-18,2025-09-18,post,reported,pricing,Other,,percent,1,0.30,present,B,Opening terms by maturity,,,later disclosure
+POST_COUPON28,Capgemini,COUPON28,2025-09-18,2025-09-18,2025-09-18,post,reported,pricing,Other,,percent,1,2.50,present,B,Opening terms by maturity,,,later disclosure
+POST_COUPON31,Capgemini,COUPON31,2025-09-18,2025-09-18,2025-09-18,post,reported,pricing,Other,,percent,1,3.125,present,B,Opening terms by maturity,,,later disclosure
+POST_COUPON34,Capgemini,COUPON34,2025-09-18,2025-09-18,2025-09-18,post,reported,pricing,Other,,percent,1,3.50,present,B,Opening terms by maturity,,,later disclosure
+POST_PAID,WNS,PAID,2025-10-17,2025-10-17,2026-02-20,post,reported,IFRS provisional,IFRS,EUR,amount,1000000,2874,present,A,Note 2 B takeover allocation,,,later disclosure
+POST_INTANG0,WNS,INTANG0,2025-10-17,2025-10-17,2026-02-20,post,reported,IFRS provisional,IFRS,EUR,amount,1000000,6,present,A,Note 2 B takeover allocation,,,later disclosure
+POST_PPE,WNS,PPE,2025-10-17,2025-10-17,2026-02-20,post,reported,IFRS provisional,IFRS,EUR,amount,1000000,74,present,A,Note 2 B takeover allocation,,,later disclosure
+POST_LIQUID,WNS,LIQUID,2025-10-17,2025-10-17,2026-02-20,post,reported,IFRS provisional,IFRS,EUR,amount,1000000,106,present,A,Note 2 B takeover allocation,,,later disclosure
+POST_CASH,WNS,CASH,2025-10-17,2025-10-17,2026-02-20,post,reported,IFRS provisional,IFRS,EUR,amount,1000000,84,present,A,Note 2 B takeover allocation,,,later disclosure
+POST_BORROW,WNS,BORROW,2025-10-17,2025-10-17,2026-02-20,post,reported,IFRS provisional,IFRS,EUR,amount,1000000,-215,present,A,Note 2 B takeover allocation,,,later disclosure
+POST_PENSION,WNS,PENSION,2025-10-17,2025-10-17,2026-02-20,post,reported,IFRS provisional,IFRS,EUR,amount,1000000,-21,present,A,Note 2 B takeover allocation,,,later disclosure
+POST_TAX0,WNS,TAX0,2025-10-17,2025-10-17,2026-02-20,post,reported,IFRS provisional,IFRS,EUR,amount,1000000,68,present,A,Note 2 B takeover allocation,,,later disclosure
+POST_OTHER0,WNS,OTHER0,2025-10-17,2025-10-17,2026-02-20,post,reported,IFRS provisional,IFRS,EUR,amount,1000000,-32,present,A,Note 2 B takeover allocation,,,later disclosure
+POST_NET0,WNS,NET0,2025-10-17,2025-10-17,2026-02-20,post,reported,IFRS provisional,IFRS,EUR,amount,1000000,70,present,A,Note 2 B takeover allocation,,,later disclosure
+POST_GW0,WNS,GW0,2025-10-17,2025-10-17,2026-02-20,post,reported,IFRS provisional,IFRS,EUR,amount,1000000,2804,present,A,Note 2 B takeover allocation,,,later disclosure
+POST_STUB_REV,WNS,STUB_REV,2025-10-17,2025-12-31,2026-02-20,post,reported,IFRS contribution,IFRS,EUR,amount,1000000,272,present,A,Note 2 B contribution and incentive instruments,,,later disclosure
+POST_STUB_NET,WNS,STUB_NET,2025-10-17,2025-12-31,2026-02-20,post,reported,IFRS contribution,IFRS,EUR,amount,1000000,20,present,A,Note 2 B contribution and incentive instruments,,,later disclosure
+POST_AWARD_BOOKED,WNS,AWARD_BOOKED,2025-10-17,2025-12-31,2026-02-20,post,reported,IFRS contribution,IFRS,EUR,amount,1000000,6,present,A,Note 2 B contribution and incentive instruments,,,later disclosure
+POST_FEES,WNS,FEES,2025-01-01,2025-12-31,2026-02-20,post,reported,IFRS transaction,IFRS,EUR,amount,1000000,37,present,A,Note 2 B transaction financing and acquisition costs,,,later disclosure
+POST_REDEMPTION,WNS,REDEMPTION,2025-01-01,2025-12-31,2026-02-20,post,reported,IFRS transaction,IFRS,EUR,amount,1000000,-216,present,A,Note 2 B transaction financing and acquisition costs,,,later disclosure
+POST_ACCRUAL,WNS,ACCRUAL,2025-10-17,2025-10-17,2026-02-20,post,reported,IFRS award accounting,IFRS,EUR,amount,1000000,35,present,A,Note 2 B employee incentive instruments,,,later disclosure
+POST_AWARD_EST,WNS,AWARD_EST,2025-10-17,2025-10-17,2026-02-20,post,reported,IFRS award accounting,IFRS,EUR,amount,1000000,64,present,A,Note 2 B employee incentive instruments,,,later disclosure
+POST_FUTURE_EXP,WNS,FUTURE_EXP,2025-10-17,,2026-02-20,post,management_forecast,forecast award accounting,Other,EUR,amount,1000000,29,present,A,Note 2 B employee incentive instruments through vesting,,,later outlook
+POST_PROCEEDS,Capgemini,PROCEEDS,2025-01-01,2025-12-31,2026-02-20,post,reported,IFRS,IFRS,EUR,amount,1000000,3963,present,A,Note 2 B financing and Note 8,,,later disclosure
+POST_INTEGRATION25,Capgemini,INTEGRATION25,2025-01-01,2025-12-31,2026-02-20,post,reported,IFRS,IFRS,EUR,amount,1000000,-39,present,A,Note 2 B financing and Note 8,,,later disclosure
+POST_EIR27,Capgemini,EIR27,2025-09-25,2025-12-31,2026-02-20,post,reported,IFRS September bonds,IFRS,,percent,1,2.4,present,A,Note 22 impact of bonds by maturity,,,later disclosure
+POST_EIR28,Capgemini,EIR28,2025-09-25,2025-12-31,2026-02-20,post,reported,IFRS September bonds,IFRS,,percent,1,2.7,present,A,Note 22 impact of bonds by maturity,,,later disclosure
+POST_EIR31,Capgemini,EIR31,2025-09-25,2025-12-31,2026-02-20,post,reported,IFRS September bonds,IFRS,,percent,1,3.3,present,A,Note 22 impact of bonds by maturity,,,later disclosure
+POST_EIR34,Capgemini,EIR34,2025-09-25,2025-12-31,2026-02-20,post,reported,IFRS September bonds,IFRS,,percent,1,3.7,present,A,Note 22 impact of bonds by maturity,,,later disclosure
+POST_INTEREST27,Capgemini,INTEREST27,2025-09-25,2025-12-31,2026-02-20,post,reported,IFRS September bonds,IFRS,EUR,amount,1000000,6,present,A,Note 22 impact of bonds by maturity,,,later disclosure
+POST_INTEREST28,Capgemini,INTEREST28,2025-09-25,2025-12-31,2026-02-20,post,reported,IFRS September bonds,IFRS,EUR,amount,1000000,4,present,A,Note 22 impact of bonds by maturity,,,later disclosure
+POST_INTEREST31,Capgemini,INTEREST31,2025-09-25,2025-12-31,2026-02-20,post,reported,IFRS September bonds,IFRS,EUR,amount,1000000,11,present,A,Note 22 impact of bonds by maturity,,,later disclosure
+POST_INTEREST34,Capgemini,INTEREST34,2025-09-25,2025-12-31,2026-02-20,post,reported,IFRS September bonds,IFRS,EUR,amount,1000000,12,present,A,Note 22 impact of bonds by maturity,,,later disclosure
+POST_GROUP_REV25,Capgemini,GROUP_REV25,2025-01-01,2025-12-31,2026-02-13,post,reported,IFRS,IFRS,EUR,amount,1000000,22465,present,F,Key figures,,,later disclosure
+POST_GROUP_OP25,Capgemini,GROUP_OP25,2025-01-01,2025-12-31,2026-02-13,post,reported,IFRS,IFRS,EUR,amount,1000000,2199,present,F,Key figures,,,later disclosure
+POST_BASIC25,Capgemini,BASIC25,2025-01-01,2025-12-31,2026-02-13,post,reported,IFRS,IFRS,EUR,per share,1,9.46,present,F,Key figures,,,later disclosure
+POST_OM25,Capgemini,OM25,2025-01-01,2025-12-31,2026-02-13,post,reported,APM,Other,,percent,1,13.3,present,F,Key figures,,,later disclosure
+POST_NORM25,Capgemini,NORM25,2025-01-01,2025-12-31,2026-02-13,post,reported,APM,Other,EUR,per share,1,12.95,present,F,Key figures,,,later disclosure
+POST_NET_CASH25,Capgemini,NET_CASH25,2025-12-31,2025-12-31,2026-02-13,post,reported,APM,Other,EUR,amount,1000000,-5306,present,F,Net cash / (net debt),,,later disclosure
+POST_Q1_REV,Capgemini,Q1_REV,2026-01-01,2026-03-31,2026-04-30,post,reported,IFRS,IFRS,EUR,amount,1000000,5943,present,R,Quarterly revenues,,,later disclosure
+POST_H1_REV,Capgemini,H1_REV,2026-01-01,2026-06-30,2026-07-30,post,reported,IFRS,IFRS,EUR,amount,1000000,12082,present,H,Key figures,,,later disclosure
+POST_H1_OP,Capgemini,H1_OP,2026-01-01,2026-06-30,2026-07-30,post,reported,IFRS,IFRS,EUR,amount,1000000,878,present,H,Key figures,,,later disclosure
+POST_H1_BASIC,Capgemini,H1_BASIC,2026-01-01,2026-06-30,2026-07-30,post,reported,IFRS,IFRS,EUR,per share,1,2.96,present,H,Key figures,,,later disclosure
+POST_H1_OM,Capgemini,H1_OM,2026-01-01,2026-06-30,2026-07-30,post,reported,APM,Other,,percent,1,12.5,present,H,Key figures,,,later disclosure
+POST_H1_NORM,Capgemini,H1_NORM,2026-01-01,2026-06-30,2026-07-30,post,reported,APM,Other,EUR,per share,1,5.29,present,H,Key figures,,,later disclosure
+POST_H1_NORM_YOY,Capgemini,H1_NORM_YOY,2026-01-01,2026-06-30,2026-07-30,post,reported,APM,Other,,percent,1,-11.9,present,H,Key figures,,,later disclosure
+POST_H1_FCF,Capgemini,H1_FCF,2026-01-01,2026-06-30,2026-07-30,post,reported,APM,Other,EUR,amount,1000000,37,present,H,Key figures,,,later disclosure
+POST_NET_CASH_H1,Capgemini,NET_CASH_H1,2026-06-30,2026-06-30,2026-07-30,post,reported,APM,Other,EUR,amount,1000000,-6454,present,H,Net cash / (net debt),,,later disclosure
+POST_PIPELINE,IBO,PIPELINE,2026-01-01,2026-06-30,2026-07-30,post,reported,pipeline indicator,Other,EUR,amount,1000000000,13.3,present,P,Slide 11 combined opportunity pipeline,,,later disclosure
+POST_INTEGRATION_H1,Capgemini,INTEGRATION_H1,2026-01-01,2026-06-30,2026-08-03,post,reported,IFRS,IFRS,EUR,amount,1000000,-37,present,I,Notes 7 and 8,,,later disclosure
+POST_INT_BORROW,Capgemini,INT_BORROW,2026-01-01,2026-06-30,2026-08-03,post,reported,IFRS,IFRS,EUR,amount,1000000,-123,present,I,Notes 7 and 8,,,later disclosure
+POST_SEP_COUPONS,Capgemini,SEP_COUPONS,2026-01-01,2026-06-30,2026-08-03,post,reported,IFRS,IFRS,EUR,amount,1000000,59,present,I,Notes 7 and 8,,,later disclosure
+POST_SEP_AMORT,Capgemini,SEP_AMORT,2026-01-01,2026-06-30,2026-08-03,post,reported,IFRS,IFRS,EUR,amount,1000000,3,present,I,Notes 7 and 8,,,later disclosure
+POST_PAID1,WNS,PAID1,2025-10-17,2025-10-17,2026-08-03,post,reported,IFRS provisional revised June 2026,IFRS,EUR,amount,1000000,2874,present,I,Note 10 takeover allocation,,,later disclosure
+POST_INTANG1,WNS,INTANG1,2025-10-17,2025-10-17,2026-08-03,post,reported,IFRS provisional revised June 2026,IFRS,EUR,amount,1000000,759,present,I,Note 10 takeover allocation,,,later disclosure
+POST_CUSTOMER,WNS,CUSTOMER,2025-10-17,2025-10-17,2026-08-03,post,reported,IFRS provisional revised June 2026,IFRS,EUR,amount,1000000,691,present,I,Note 10 takeover allocation,,,later disclosure
+POST_TECHNOLOGY,WNS,TECHNOLOGY,2025-10-17,2025-10-17,2026-08-03,post,reported,IFRS provisional revised June 2026,IFRS,EUR,amount,1000000,62,present,I,Note 10 takeover allocation,,,later disclosure
+POST_LIFE_C,WNS,LIFE_C,2025-10-17,2025-10-17,2026-08-03,post,reported,IFRS provisional revised June 2026,IFRS,,years,1,14,present,I,Note 10 takeover allocation,,,later disclosure
+POST_LIFE_T,WNS,LIFE_T,2025-10-17,2025-10-17,2026-08-03,post,reported,IFRS provisional revised June 2026,IFRS,,years,1,3,present,I,Note 10 takeover allocation,,,later disclosure
+POST_PROVISIONS,WNS,PROVISIONS,2025-10-17,2025-10-17,2026-08-03,post,reported,IFRS provisional revised June 2026,IFRS,EUR,amount,1000000,-79,present,I,Note 10 takeover allocation,,,later disclosure
+POST_TAX1,WNS,TAX1,2025-10-17,2025-10-17,2026-08-03,post,reported,IFRS provisional revised June 2026,IFRS,EUR,amount,1000000,-128,present,I,Note 10 takeover allocation,,,later disclosure
+POST_PPA_DTL,WNS,PPA_DTL,2025-10-17,2025-10-17,2026-08-03,post,reported,IFRS provisional revised June 2026,IFRS,EUR,amount,1000000,-190,present,I,Note 10 takeover allocation,,,later disclosure
+POST_OTHER1,WNS,OTHER1,2025-10-17,2025-10-17,2026-08-03,post,reported,IFRS provisional revised June 2026,IFRS,EUR,amount,1000000,-122,present,I,Note 10 takeover allocation,,,later disclosure
+POST_NET1,WNS,NET1,2025-10-17,2025-10-17,2026-08-03,post,reported,IFRS provisional revised June 2026,IFRS,EUR,amount,1000000,458,present,I,Note 10 takeover allocation,,,later disclosure
+POST_GW1,WNS,GW1,2025-10-17,2025-10-17,2026-08-03,post,reported,IFRS provisional revised June 2026,IFRS,EUR,amount,1000000,2416,present,I,Note 10 takeover allocation,,,later disclosure
+POST_Q3_REV,Capgemini,Q3_REV,2026-07-01,2026-09-30,2026-10-30,post,reported,IFRS,IFRS,EUR,amount,1000000,6073,present,T,Quarterly revenue table,,,later disclosure
+POST_M9_REV,Capgemini,M9_REV,2026-01-01,2026-09-30,2026-10-30,post,reported,IFRS,IFRS,EUR,amount,1000000,18155,present,T,Quarterly revenue table,,,later disclosure
+POST_M9_CC,Capgemini,M9_CC,2026-01-01,2026-09-30,2026-10-30,post,reported,APM,Other,,percent,1,11.4,present,T,Quarterly revenue table,,,later disclosure
+POST_FY25_LOW,Capgemini,FY25_LOW,2025-01-01,2025-12-31,2025-10-28,post,management_forecast,forecast constant currency,Other,,percent,1,2,present,Q,Outlook,,,later outlook
+POST_FY25_HIGH,Capgemini,FY25_HIGH,2025-01-01,2025-12-31,2025-10-28,post,management_forecast,forecast constant currency,Other,,percent,1,2.5,present,Q,Outlook,,,later outlook
+POST_FEB_LOW,Capgemini,FEB_LOW,2026-01-01,2026-12-31,2026-02-13,post,management_forecast,forecast constant currency,Other,,percent,1,6.5,present,F,Outlook,,,later outlook
+POST_FEB_HIGH,Capgemini,FEB_HIGH,2026-01-01,2026-12-31,2026-02-13,post,management_forecast,forecast constant currency,Other,,percent,1,8.5,present,F,Outlook,,,later outlook
+POST_APR_LOW,Capgemini,APR_LOW,2026-01-01,2026-12-31,2026-04-30,post,management_forecast,forecast constant currency,Other,,percent,1,6.5,present,R,Outlook,,,later outlook
+POST_APR_HIGH,Capgemini,APR_HIGH,2026-01-01,2026-12-31,2026-04-30,post,management_forecast,forecast constant currency,Other,,percent,1,8.5,present,R,Outlook,,,later outlook
+POST_JUL_LOW,Capgemini,JUL_LOW,2026-01-01,2026-12-31,2026-07-30,post,management_forecast,forecast constant currency,Other,,percent,1,8.5,present,H,Outlook,,,later outlook
+POST_JUL_HIGH,Capgemini,JUL_HIGH,2026-01-01,2026-12-31,2026-07-30,post,management_forecast,forecast constant currency,Other,,percent,1,9,present,H,Outlook,,,later outlook
+POST_OCT_CC_LOW,Capgemini,OCT_CC_LOW,2026-01-01,2026-12-31,2026-10-30,post,management_forecast,forecast group targets,Other,,percent,1,9,present,T,Outlook,,,later outlook
+POST_OCT_CC_HIGH,Capgemini,OCT_CC_HIGH,2026-01-01,2026-12-31,2026-10-30,post,management_forecast,forecast group targets,Other,,percent,1,9.5,present,T,Outlook,,,later outlook
+POST_OCT_MARGIN_LOW,Capgemini,OCT_MARGIN_LOW,2026-01-01,2026-12-31,2026-10-30,post,management_forecast,forecast group targets,Other,,percent,1,13.6,present,T,Outlook,,,later outlook
+POST_OCT_MARGIN_HIGH,Capgemini,OCT_MARGIN_HIGH,2026-01-01,2026-12-31,2026-10-30,post,management_forecast,forecast group targets,Other,,percent,1,13.8,present,T,Outlook,,,later outlook
+POST_OCT_FCF_LOW,Capgemini,OCT_FCF_LOW,2026-01-01,2026-12-31,2026-10-30,post,management_forecast,forecast group targets,Other,EUR,amount,1000000000,1.8,present,T,Outlook,,,later outlook
+POST_OCT_FCF_HIGH,Capgemini,OCT_FCF_HIGH,2026-01-01,2026-12-31,2026-10-30,post,management_forecast,forecast group targets,Other,EUR,amount,1000000000,1.9,present,T,Outlook,,,later outlook

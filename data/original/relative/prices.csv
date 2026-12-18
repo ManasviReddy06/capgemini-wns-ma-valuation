@@ -1,0 +1,9 @@
+ticker,session,close_usd,previous_date,previous_close,url,sha256
+ACN,2025-07-03,304.78,2025-07-02,302.29,https://query1.finance.yahoo.com/v8/finance/chart/ACN?period1=1751328000&period2=1751673600&interval=1d,e3ee7b4b9ccfb4b447a7c2cd7c35e64cee8f757df4c1bf3fec2388874acd7435
+CNXC,2025-07-03,57.16,2025-07-02,56.78,https://query1.finance.yahoo.com/v8/finance/chart/CNXC?period1=1751328000&period2=1751673600&interval=1d,b8a7864a515b660ce86bb8d6b04712c133080e91b524fc1e6205efb6c76f58a2
+CTSH,2025-07-03,80.98,2025-07-02,80.25,https://query1.finance.yahoo.com/v8/finance/chart/CTSH?period1=1751328000&period2=1751673600&interval=1d,08a9e81f487b3393c15a5eb616459b871d298747069aa2f8aae3d47de039e2ef
+EXLS,2025-07-03,45.27,2025-07-02,44.65,https://query1.finance.yahoo.com/v8/finance/chart/EXLS?period1=1751328000&period2=1751673600&interval=1d,6179f5270a513153da5542aa6197e84314a0b5e9888615bc376d862d87fa4dd9
+G,2025-07-03,45.92,2025-07-02,44.99,https://query1.finance.yahoo.com/v8/finance/chart/G?period1=1751328000&period2=1751673600&interval=1d,a55b2d0cb7a90719c4ddff14c61ecac33129d7eee4565c4f2dbca52bcbcda228
+IBEX,2025-07-03,30.63,2025-07-02,29.94,https://query1.finance.yahoo.com/v8/finance/chart/IBEX?period1=1751328000&period2=1751673600&interval=1d,bf22ba490561664cdf845565ba10a4e57253a93edf2524407381b9e6f2d1c2aa
+INFY,2025-07-03,18.96,2025-07-02,18.88,https://query1.finance.yahoo.com/v8/finance/chart/INFY?period1=1751328000&period2=1751673600&interval=1d,b5d47d4537eb2fdf6cc3a88720196454314d1fef13c52e50f9a013eb4310ad75
+TTEC,2025-07-03,5.17,2025-07-02,4.98,https://query1.finance.yahoo.com/v8/finance/chart/TTEC?period1=1751328000&period2=1751673600&interval=1d,c3dd2779a665ebdee175eeaff0d63ee2814e62c013a9c8b71266a8690425e161

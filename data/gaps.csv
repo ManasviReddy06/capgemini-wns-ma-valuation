@@ -1,0 +1,11 @@
+gap_id,entity,metric,period,reason,impact,next_action,owner,status
+Capgemini-2020-DA,Capgemini,DA,2020-12-31,Combined D&A and impairment line. Pure D&A not isolated in extraction.,Use separate proxy only,Verify impairment split in asset notes,Research,open
+Capgemini-2020-EBITDA,Capgemini,EBITDA,2020-12-31,Combined D&A and impairment line. Pure D&A not isolated in extraction.,Use separate proxy only,Verify impairment split in asset notes,Research,open
+Capgemini-2021-DA,Capgemini,DA,2021-12-31,Combined D&A and impairment line. Pure D&A not isolated in extraction.,Use separate proxy only,Verify impairment split in asset notes,Research,open
+Capgemini-2021-EBITDA,Capgemini,EBITDA,2021-12-31,Combined D&A and impairment line. Pure D&A not isolated in extraction.,Use separate proxy only,Verify impairment split in asset notes,Research,open
+Capgemini-2022-DA,Capgemini,DA,2022-12-31,Combined D&A and impairment line. Pure D&A not isolated in extraction.,Use separate proxy only,Verify impairment split in asset notes,Research,open
+Capgemini-2022-EBITDA,Capgemini,EBITDA,2022-12-31,Combined D&A and impairment line. Pure D&A not isolated in extraction.,Use separate proxy only,Verify impairment split in asset notes,Research,open
+Capgemini-2023-DA,Capgemini,DA,2023-12-31,Combined D&A and impairment line. Pure D&A not isolated in extraction.,Use separate proxy only,Verify impairment split in asset notes,Research,open
+Capgemini-2023-EBITDA,Capgemini,EBITDA,2023-12-31,Combined D&A and impairment line. Pure D&A not isolated in extraction.,Use separate proxy only,Verify impairment split in asset notes,Research,open
+Capgemini-2024-DA,Capgemini,DA,2024-12-31,Combined D&A and impairment line. Pure D&A not isolated in extraction.,Use separate proxy only,Verify impairment split in asset notes,Research,open
+Capgemini-2024-EBITDA,Capgemini,EBITDA,2024-12-31,Combined D&A and impairment line. Pure D&A not isolated in extraction.,Use separate proxy only,Verify impairment split in asset notes,Research,open

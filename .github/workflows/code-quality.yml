@@ -1,0 +1,35 @@
+name: Code quality
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  quality:
+    runs-on: windows-latest
+    timeout-minutes: 10
+    env:
+      PYTHONUTF8: "1"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.10.11'
+          cache: pip
+      - run: python -m pip install ruff==0.14.1
+      - run: python -m compileall -q app.py src validation verification audit tests
+      - name: Check Python correctness
+        run: ruff check . --output-format github
+      - name: Check tracked paths, embedded credentials and internal links
+        if: always()
+        shell: pwsh
+        run: |
+          python -m validation.repository | Tee-Object -FilePath repository-check.txt
+          exit $LASTEXITCODE
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: repository-check
+          path: repository-check.txt
+          retention-days: 14
+          if-no-files-found: warn

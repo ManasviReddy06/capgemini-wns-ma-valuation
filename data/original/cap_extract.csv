@@ -1,0 +1,221 @@
+source,section,metric,fy,amount,source_line
+CG20,218,REV,2020,15848.0,"Revenues 4 and 6 14,125 100.0 15,848 100.0"
+CG20,218,COST,2020,-11712.0,"Cost of services rendered (10,274) (72.7) (11,712) (73.9)"
+CG20,218,SELL,2020,-1113.0,"Selling expenses (1,123) (8.0) (1,113) (7.0)"
+CG20,218,ADMIN,2020,-1144.0,"General and administrative expenses (987) (7.0) (1,144) (7.2)"
+CG20,218,OPEX,2020,-13969.0,"Operating expenses 7 (12,384) (87.7) (13,969) (88.1)"
+CG20,218,OM,2020,1879.0,"Operating margin (1) 1,741 12.3 1,879 11.9"
+CG20,218,OTHER,2020,-377.0,Other operating income and expense 8 (308) (2.2) (377) (2.4)
+CG20,218,EBIT,2020,1502.0,"Operating profit 1,433 10.1 1,502 9.5"
+CG20,218,FIN,2020,-147.0,Net financial expense (79) (0.6) (147) (0.9)
+CG20,218,TAX,2020,-400.0,Income tax expense 10 (502) (3.5) (400) (2.5)
+CG20,218,NI,2020,955.0,PROFIT FOR THE YEAR 852 6.0 955 6.1
+CG20,218,OWN,2020,957.0,Owners of the Company 856 6.0 957 6.1
+CG20,218,BASIC,2020,5.71,Basic earnings per share (in euros) 11 5.15 5.71
+CG20,218,DIL,2020,5.55,Diluted earnings per share (in euros) 11 5.00 5.55
+CG20,220,GW,2020,9795.0,"Goodwill 13 and 16 7,662 9,795"
+CG20,220,IA,2020,1100.0,"Intangible assets 13 645 1,100"
+CG20,220,AR,2020,2688.0,"Trade receivables 20 2,121 2,688"
+CG20,220,CASH,2020,2836.0,"Cash and cash equivalents 22 2,461 2,836"
+CG20,220,CA,2020,7839.0,"Total current assets 6,563 7,839"
+CG20,220,ASSETS,2020,21954.0,"TOTAL ASSETS 18,135 21,954"
+CG20,220,EQUITY,2020,6103.0,"Equity (attributable to owners of the Company) 8,424 6,103"
+CG20,220,TE,2020,6115.0,"Total equity 8,419 6,115"
+CG20,220,LONG,2020,7127.0,"Long-term borrowings 22 2,564 7,127"
+CG20,220,LL,2020,681.0,Non-current lease liabilities 15 592 681
+CG20,220,NCL,2020,9864.0,"Total non-current liabilities 4,596 9,864"
+CG20,220,SHORT,2020,951.0,Short-term borrowings and bank overdrafts 22 717 951
+CG20,220,LC,2020,287.0,Current lease liabilities 15 221 287
+CG20,220,CL,2020,5975.0,"Total current liabilities 5,120 5,975"
+CG20,221,DAI,2020,649.0,fixed assets and lease right-of-use assets 545 649
+CG20,221,PRE,2020,2056.0,"Cash flows from operations before net finance costs and income tax (A) 1,981 2,056"
+CG20,221,PAID,2020,-351.0,Income tax paid (B) (217) (351)
+CG20,221,WC,2020,-44.0,Change in operating working capital (C) 30 (44)
+CG20,221,CFO,2020,1661.0,"NET CASH FROM (USED IN) OPERATING ACTIVITIES (D=A+B+C) 1,794 1,661"
+CG20,221,CAPEX,2020,-206.0,"Acquisitions of property, plant and equipment and intangible assets 13 and 14 (222) (206)"
+CG20,221,ACQ,2020,-1557.0,"cash and cash equivalents acquired (165) (1,557)"
+CG20,221,CFI,2020,-1714.0,"NET CASH FROM (USED IN) INVESTING ACTIVITIES (E) (868) (1,714)"
+CG20,221,DIV,2020,-226.0,Dividends paid (282) (226)
+CG20,221,BUY,2020,-514.0,Net payments relating to transactions in Capgemini SE shares (134) (514)
+CG20,221,CFF,2020,562.0,NET CASH FROM (USED IN) FINANCING ACTIVITIES (F) (468) 562
+CG20,221,FX,2020,-131.0,Effect of exchange rate movements on cash and cash equivalents (h) (12) (131)
+CG20,221,OPEN,2020,2450.0,"CASH AND CASH EQUIVALENTS AT BEGINNING OF PERIOD (I) 22 2,004 2,450"
+CG20,221,CLOSE,2020,2828.0,"CASH AND CASH EQUIVALENTS AT END OF PERIOD (G+H+I) 22 2,450 2,828"
+CG20,234,INTEREST,2020,-118.0,Net interest on borrowings (57) (118)
+CG20,234,LEASEINT,2020,-25.0,Interest on lease liabilities (22) (25)
+CG21,239,REV,2021,18160.0,"Revenues 4 and 6 15,848 100.0 18,160 100.0"
+CG21,239,COST,2021,-13368.0,"Cost of services rendered (11,712) (73.9) (13,368) (73.6)"
+CG21,239,SELL,2021,-1196.0,"Selling expenses (1,113) (7.0) (1,196) (6.6)"
+CG21,239,ADMIN,2021,-1256.0,"General and administrative expenses (1,144) (7.2) (1,256) (6.9)"
+CG21,239,OPEX,2021,-15820.0,"Operating expenses 7 (13,969) (88.1) (15,820) (87.1)"
+CG21,239,OM,2021,2340.0,"Operating margin(1) 1,879 11.9 2,340 12.9"
+CG21,239,OTHER,2021,-501.0,Other operating income and expense 8 (377) (2.4) (501) (2.8)
+CG21,239,EBIT,2021,1839.0,"Operating profit 1,502 9.5 1,839 10.1"
+CG21,239,FIN,2021,-159.0,Net financial expense (147) (0.9) (159) (0.8)
+CG21,239,TAX,2021,-526.0,Income tax expense 10 (400) (2.5) (526) (2.9)
+CG21,239,NI,2021,1159.0,"PROFIT FOR THE YEAR 955 6.1 1,159 6.4"
+CG21,239,OWN,2021,1157.0,"Owners of the Company 957 6.1 1,157 6.4"
+CG21,239,BASIC,2021,6.87,Basic earnings per share (in euros) 11 5.71 6.87
+CG21,239,DIL,2021,6.66,Diluted earnings per share (in euros) 11 5.55 6.66
+CG21,241,GW,2021,10633.0,"Goodwill 13 and 16 9,795 10,633"
+CG21,241,IA,2021,1003.0,"Intangible assets 13 1,100 1,003"
+CG21,241,AR,2021,3109.0,"Trade receivables 20 2,688 3,109"
+CG21,241,CASH,2021,3129.0,"Cash and cash equivalents 22 2,836 3,129"
+CG21,241,CA,2021,8999.0,"Total current assets 7,839 8,999"
+CG21,241,ASSETS,2021,24033.0,"TOTAL ASSETS 21,954 24,033"
+CG21,241,EQUITY,2021,8467.0,"Equity (attributable to owners of the Company) 6,103 8,467"
+CG21,241,TE,2021,8479.0,"Total equity 6,115 8,479"
+CG21,241,LONG,2021,6654.0,"Long‑term borrowings 22 7,127 6,654"
+CG21,241,LL,2021,627.0,Non‑current lease liabilities 15 681 627
+CG21,241,NCL,2021,9037.0,"Total non‑current liabilities 9,864 9,037"
+CG21,241,SHORT,2021,87.0,Short‑term borrowings and bank overdrafts 22 951 87
+CG21,241,LC,2021,274.0,Current lease liabilities 15 287 274
+CG21,241,CL,2021,6517.0,"Total current liabilities 5,975 6,517"
+CG21,242,DAI,2021,672.0,fixed assets and lease right‑of‑use assets 649 672
+CG21,242,PRE,2021,2492.0,"Cash flows from operations before net finance costs and income tax (A) 2,056 2,492"
+CG21,242,PAID,2021,-440.0,Income tax paid (B) (351) (440)
+CG21,242,WC,2021,529.0,Change in operating working capital (C) (44) 529
+CG21,242,CFO,2021,2581.0,"NET CASH FROM (USED IN) OPERATING ACTIVITIES (D=A+B+C) 1,661 2,581"
+CG21,242,CAPEX,2021,-266.0,"Acquisitions of property, plant and equipment and intangible assets 13 and 14 (206) (266)"
+CG21,242,ACQ,2021,-369.0,"cash and cash equivalents acquired (1,557) (369)"
+CG21,242,CFI,2021,-678.0,"NET CASH FROM (USED IN) INVESTING ACTIVITIES (E) (1,714) (678)"
+CG21,242,DIV,2021,-329.0,Dividends paid (226) (329)
+CG21,242,BUY,2021,-197.0,Net payments relating to transactions in Capgemini SE shares (514) (197)
+CG21,242,CFF,2021,-1746.0,"NET CASH FROM (USED IN) FINANCING ACTIVITIES (F) 562 (1,746)"
+CG21,242,FX,2021,134.0,Effect of exchange rate movements on cash and cash equivalents (H) (131) 134
+CG21,242,OPEN,2021,2828.0,"CASH AND CASH EQUIVALENTS AT BEGINNING OF PERIOD (I) 22 2,450 2,828"
+CG21,242,CLOSE,2021,3119.0,"CASH AND CASH EQUIVALENTS AT END OF PERIOD (G+H+I) 22 2,828 3,119"
+CG21,253,INTEREST,2021,-126.0,Net interest on borrowings (118) (126)
+CG21,253,LEASEINT,2021,-19.0,Interest on lease liabilities (25) (19)
+CG22,265,REV,2022,21995.0,"Revenues 4 and 6 18,160 100.0 21,995 100.0"
+CG22,265,COST,2022,-16163.0,"Cost of services rendered (13,368) (73.6) (16,163) (73.5)"
+CG22,265,SELL,2022,-1518.0,"Selling expenses (1,196) (6.6) (1,518) (6.9)"
+CG22,265,ADMIN,2022,-1447.0,"General and administrative expenses (1,256) (6.9) (1,447) (6.6)"
+CG22,265,OPEX,2022,-19128.0,"Operating expenses 7 (15,820) (87.1) (19,128) (87.0)"
+CG22,265,OM,2022,2867.0,"Operating margin(1) 2,340 12.9 2,867 13.0"
+CG22,265,OTHER,2022,-474.0,Other operating income and expenses 8 (501) (2.8) (474) (2.1)
+CG22,265,EBIT,2022,2393.0,"Operating profit 1,839 10.1 2,393 10.9"
+CG22,265,FIN,2022,-129.0,Net financial expense (159) (0.8) (129) (0.6)
+CG22,265,TAX,2022,-710.0,Income tax expense 10 (526) (2.9) (710) (3.3)
+CG22,265,NI,2022,1550.0,"PROFIT FOR THE YEAR 1,159 6.4 1,550 7.0"
+CG22,265,OWN,2022,1547.0,"Owners of the Company 1,157 6.4 1,547 7.0"
+CG22,265,BASIC,2022,9.09,Basic earnings per share (in euros) 11 6.87 9.09
+CG22,265,DIL,2022,8.79,Diluted earnings per share (in euros) 11 6.66 8.79
+CG22,267,GW,2022,11090.0,"Goodwill 13 and 16 10,633 11,090"
+CG22,267,IA,2022,906.0,"Intangible assets 13 1,003 906"
+CG22,267,AR,2022,3329.0,"Trade receivables 20 3,109 3,329"
+CG22,267,CASH,2022,3802.0,"Cash and cash equivalents 22 3,129 3,802"
+CG22,267,CA,2022,10342.0,"Total current assets 8,999 10,342"
+CG22,267,ASSETS,2022,25479.0,"TOTAL ASSETS 24,033 25,479"
+CG22,267,EQUITY,2022,9727.0,"Equity (attributable to owners of the Company) 8,467 9,727"
+CG22,267,TE,2022,9743.0,"Total equity 8,479 9,743"
+CG22,267,LONG,2022,5655.0,"Long‑term borrowings 22 6,654 5,655"
+CG22,267,LL,2022,533.0,Non‑current lease liabilities 15 627 533
+CG22,267,NCL,2022,7671.0,"Total non‑current liabilities 9,037 7,671"
+CG22,267,SHORT,2022,1102.0,"Short‑term borrowings and bank overdrafts 22 87 1,102"
+CG22,267,LC,2022,257.0,Current lease liabilities 15 274 257
+CG22,267,CL,2022,8065.0,"Total current liabilities 6,517 8,065"
+CG22,268,DAI,2022,719.0,assets 672 719
+CG22,268,PRE,2022,3161.0,"Cash flows from operations before net finance costs and income tax (A) 2,492 3,161"
+CG22,268,PAID,2022,-451.0,Income tax paid (B) (440) (451)
+CG22,268,WC,2022,-193.0,Change in operating working capital (C) 529 (193)
+CG22,268,CFO,2022,2517.0,"NET CASH FROM (USED IN) OPERATING ACTIVITIES (D=A+B+C) 2,581 2,517"
+CG22,268,CAPEX,2022,-290.0,"Acquisitions of property, plant and equipment and intangible assets 13 and 14 (266) (290)"
+CG22,268,ACQ,2022,-204.0,acquired (369) (204)
+CG22,268,CFI,2022,-659.0,NET CASH FROM (USED IN) INVESTING ACTIVITIES (E) (678) (659)
+CG22,268,DIV,2022,-409.0,Dividends paid (329) (409)
+CG22,268,BUY,2022,-826.0,Net payments relating to transactions in Capgemini SE shares (197) (826)
+CG22,268,CFF,2022,-1124.0,"NET CASH FROM (USED IN) FINANCING ACTIVITIES (F) (1,746) (1,124)"
+CG22,268,FX,2022,-58.0,Effect of exchange rate movements on cash and cash equivalents (H) 134 (58)
+CG22,268,OPEN,2022,3119.0,"CASH AND CASH EQUIVALENTS AT BEGINNING OF PERIOD (I) 22 2,828 3,119"
+CG22,268,CLOSE,2022,3795.0,"CASH AND CASH EQUIVALENTS AT END OF PERIOD (G+H+I) 22 3,119 3,795"
+CG22,279,INTEREST,2022,-119.0,Net interest on borrowings (126) (119)
+CG22,279,LEASEINT,2022,-16.0,Interest on lease liabilities (19) (16)
+CG23,279,REV,2023,22522.0,"Revenues 4 and 6 21,995 100 22,522 100"
+CG23,279,COST,2023,-16474.0,"Cost of services rendered (16,163) (73.5) (16,474) (73.1)"
+CG23,279,SELL,2023,-1598.0,"Selling expenses (1,518) (6.9) (1,598) (7.1)"
+CG23,279,ADMIN,2023,-1459.0,"General and administrative expenses (1,447) (6.6) (1,459) (6.5)"
+CG23,279,OPEX,2023,-19531.0,"Operating expenses 7 (19,128) (87.0) (19,531) (86.7)"
+CG23,279,OM,2023,2991.0,"Operating margin(1) 2,867 13.0 2,991 13.3"
+CG23,279,OTHER,2023,-645.0,Other operating income and expenses 8 (474) (2.1) (645) (2.9)
+CG23,279,EBIT,2023,2346.0,"Operating profit 2,393 10.9 2,346 10.4"
+CG23,279,FIN,2023,-42.0,Net financial expense (129) (0.6) (42) (0.2)
+CG23,279,TAX,2023,-626.0,Income tax expense 10 (710) (3.3) (626) (2.8)
+CG23,279,NI,2023,1668.0,"PROFIT FOR THE YEAR 1,550 7.0 1,668 7.4"
+CG23,279,OWN,2023,1663.0,"Owners of the Company 1,547 7.0 1,663 7.4"
+CG23,279,BASIC,2023,9.7,Basic earnings per share (in euros) 11 9.09 9.70
+CG23,279,DIL,2023,9.37,Diluted earnings per share (in euros) 11 8.79 9.37
+CG23,281,GW,2023,11213.0,"Goodwill 13 and 16 11,090 11,213"
+CG23,281,IA,2023,798.0,Intangible assets 13 906 798
+CG23,281,AR,2023,3286.0,"Trade receivables 20 3,329 3,286"
+CG23,281,CASH,2023,3536.0,"Cash and cash equivalents 22 3,802 3,536"
+CG23,281,CA,2023,9744.0,"Total current assets 10,342 9,744"
+CG23,281,ASSETS,2023,24700.0,"TOTAL ASSETS 25,479 24,700"
+CG23,281,EQUITY,2023,10454.0,"Equity (attributable to owners of the Company) 9,727 10,454"
+CG23,281,TE,2023,10473.0,"Total equity 9,743 10,473"
+CG23,281,LONG,2023,5071.0,"Long‑term borrowings 22 5,655 5,071"
+CG23,281,LL,2023,598.0,Non‑current lease liabilities 15 533 598
+CG23,281,NCL,2023,6978.0,"Total non‑current liabilities 7,671 6,978"
+CG23,281,SHORT,2023,675.0,"Short‑term borrowings and bank overdrafts 22 1,102 675"
+CG23,281,LC,2023,251.0,Current lease liabilities 15 257 251
+CG23,281,CL,2023,7249.0,"Total current liabilities 8,065 7,249"
+CG23,282,DAI,2023,700.0,"Depreciation, amortization and impairment of fixed assets and lease right‑of‑use assets 719 700"
+CG23,282,PRE,2023,3308.0,"Cash flows from operations before net finance costs and income tax (A) 3,161 3,308"
+CG23,282,PAID,2023,-463.0,Income tax paid (B) (451) (463)
+CG23,282,WC,2023,-320.0,Change in operating working capital (C) 23 (193) (320)
+CG23,282,CFO,2023,2525.0,"NET CASH FROM (USED IN) OPERATING ACTIVITIES (D=A+B+C) 2,517 2,525"
+CG23,282,CAPEX,2023,-259.0,"Acquisitions of property, plant and equipment and intangible assets 13 and 14 (290) (259)"
+CG23,282,ACQ,2023,-343.0,cash and cash equivalents acquired (204) (343)
+CG23,282,CFI,2023,-383.0,NET CASH FROM (USED IN) INVESTING ACTIVITIES (E) (659) (383)
+CG23,282,DIV,2023,-559.0,Dividends paid (409) (559)
+CG23,282,BUY,2023,-876.0,Net payments relating to transactions in Capgemini SE shares (826) (876)
+CG23,282,CFF,2023,-2305.0,"NET CASH FROM (USED IN) FINANCING ACTIVITIES (F) (1,124) (2,305)"
+CG23,282,FX,2023,-115.0,Effect of exchange rate movements on cash and cash equivalents (H) (58) (115)
+CG23,282,OPEN,2023,3795.0,"CASH AND CASH EQUIVALENTS AT BEGINNING OF PERIOD (I) 22 3,119 3,795"
+CG23,282,CLOSE,2023,3517.0,"CASH AND CASH EQUIVALENTS AT END OF PERIOD (G+H+I) 22 3,795 3,517"
+CG23,293,INTEREST,2023,-142.0,Net interest on borrowings (119) (142)
+CG23,293,LEASEINT,2023,-29.0,Interest on lease liabilities (16) (29)
+CG24,380,REV,2024,22096.0,"Revenues 4 and 6 22,522 100 22,096 100"
+CG24,380,COST,2024,-16044.0,"Cost of services rendered (16,474) (73.1) (16,044) (72.6)"
+CG24,380,SELL,2024,-1634.0,"Selling expenses (1,598) (7.1) (1,634) (7.4)"
+CG24,380,ADMIN,2024,-1484.0,"General and administrative expenses (1,459) (6.5) (1,484) (6.7)"
+CG24,380,OPEX,2024,-19162.0,"Operating expenses 7 (19,531) (86.7) (19,162) (86.7)"
+CG24,380,OM,2024,2934.0,"Operating margin(1) 2,991 13.3 2,934 13.3"
+CG24,380,OTHER,2024,-578.0,Other operating income and expenses 8 (645) (2.9) (578) (2.6)
+CG24,380,EBIT,2024,2356.0,"Operating profit 2,346 10.4 2,356 10.7"
+CG24,380,FIN,2024,13.0,Net financial expense/income (42) (0.2) 13 0.1
+CG24,380,TAX,2024,-681.0,Income tax expense 10 (626) (2.8) (681) (3.2)
+CG24,380,NI,2024,1677.0,"PROFIT FOR THE YEAR 1,668 7.4 1,677 7.6"
+CG24,380,OWN,2024,1671.0,"Owners of the Company 1,663 7.4 1,671 7.6"
+CG24,380,BASIC,2024,9.82,Basic earnings per share (in euros) 11 9.70 9.82
+CG24,380,DIL,2024,9.47,Diluted earnings per share (in euros) 11 9.37 9.47
+CG24,382,GW,2024,12343.0,"Goodwill 13 and 16 11,213 12,343"
+CG24,382,IA,2024,837.0,Intangible assets 13 798 837
+CG24,382,AR,2024,3238.0,"Trade receivables 20 3,286 3,238"
+CG24,382,CASH,2024,2789.0,"Cash and cash equivalents 22 3,536 2,789"
+CG24,382,CA,2024,9308.0,"Total current assets 9,744 9,308"
+CG24,382,ASSETS,2024,25660.0,"TOTAL ASSETS 24,700 25,660"
+CG24,382,EQUITY,2024,11775.0,"Equity (attributable to owners of the Company) 10,454 11,775"
+CG24,382,TE,2024,11797.0,"Total equity 10,473 11,797"
+CG24,382,LONG,2024,4281.0,"Long‑term borrowings 22 5,071 4,281"
+CG24,382,LL,2024,671.0,Non‑current lease liabilities 15 598 671
+CG24,382,NCL,2024,6154.0,"Total non‑current liabilities 6,978 6,154"
+CG24,382,SHORT,2024,863.0,Short‑term borrowings and bank overdrafts 22 675 863
+CG24,382,LC,2024,262.0,Current lease liabilities 15 251 262
+CG24,382,CL,2024,7709.0,"Total current liabilities 7,249 7,709"
+CG24,383,DAI,2024,683.0,assets 700 683
+CG24,383,PRE,2024,3261.0,"Cash flows from operations before net finance costs and income tax (A) 3,308 3,261"
+CG24,383,PAID,2024,-521.0,Income tax paid (B) (463) (521)
+CG24,383,WC,2024,-214.0,Change in operating working capital (C) 23 (320) (214)
+CG24,383,CFO,2024,2526.0,"NET CASH FROM (USED IN) OPERATING ACTIVITIES (D=A+B+C) 2,525 2,526"
+CG24,383,CAPEX,2024,-315.0,"Acquisitions of property, plant and equipment and intangible assets 13 and 14 (259) (315)"
+CG24,383,ACQ,2024,-827.0,acquired (343) (827)
+CG24,383,CFI,2024,-1337.0,"NET CASH FROM (USED IN) INVESTING ACTIVITIES (E) (383) (1,337)"
+CG24,383,DIV,2024,-584.0,Dividends paid (559) (584)
+CG24,383,BUY,2024,-989.0,Net payments relating to transactions in Capgemini SE shares (876) (989)
+CG24,383,CFF,2024,-2016.0,"NET CASH FROM (USED IN) FINANCING ACTIVITIES (F) (2,305) (2,016)"
+CG24,383,FX,2024,97.0,Effect of exchange rate movements on cash and cash equivalents (H) (115) 97
+CG24,383,OPEN,2024,3517.0,"CASH AND CASH EQUIVALENTS AT BEGINNING OF PERIOD (I) 22 3,795 3,517"
+CG24,383,CLOSE,2024,2787.0,"CASH AND CASH EQUIVALENTS AT END OF PERIOD (G+H+I) 22 3,517 2,787"
+CG24,395,INTEREST,2024,-136.0,Interest on borrowings (142) (136)
+CG24,395,LEASEINT,2024,-33.0,Interest on lease liabilities (29) (33)

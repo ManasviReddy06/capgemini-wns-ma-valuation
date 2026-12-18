@@ -1,0 +1,15 @@
+{
+  "app.py": "6b404a06824e6d8539b3134a6bb3393e7bb931784bff2d96ddb9cfa6ec8226c0",
+  "src/platform_model.py": "cbd771c5dd431fa987fea24f45edcb6360e481618a3276d06867d07cbdfa6ff6",
+  "requirements.txt": "b472b3e0ede737b57db2bf6848e0065042997eebd33c08f276721d69697e47bb",
+  "src/merger.py": "5415f96b723cf65bcf8125a13f5157ce90408594006a9c2a9eb028e2a8723584",
+  "src/risk.py": "45bfb00178ca66030c421aaea3b64df81a44b8a76ec1114db3f17ff2b07e8cde",
+  "src/valuation.py": "6100b21c69f719e2998914df48c41d9928c3b84b16e39abbec5510698146db13",
+  "src/merger_excel.py": "96f4227c1fb44847d83748de9e044fcea9c5041b774258a419a01d72afef645b",
+  "src/verify_merger.ps1": "0d5eb19b932e5fcc608a5f8a1c3bb565531d26e930ed4f4a3ed181661418282e",
+  "src/valuation_excel.py": "06a555da255dc4ea514553fbcd7ce1772053b6710b4e84b17ec4fa1f3cddc9ba",
+  "outputs/valuation/WNS_valuation.xlsx": "3cc9a5b575d931e83de1a9cbee61a1bfbf8bd42d0bb9d915b0f8ca4bc6c1ad45",
+  "outputs/merger/Capgemini_WNS_merger.xlsx": "1393dfb0f42dfd0ad6ffcadd9180dd77873bd003a72fddc40a6939efa8dedc25",
+  "src/history.py": "f71794eb2429fc57205e7032b36eb7d155833c3bb1f5ba4de9b10e039d87e494",
+  "docs/risk.md": "3f7d325b331cf598c66b73cbefacaacfb28ad1bf8845b7c793a7d26b9e2b5b48"
+}

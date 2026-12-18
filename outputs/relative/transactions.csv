@@ -1,0 +1,8 @@
+announced,buyer,target,ev_usdm,ev_sales,ev_ebitda,group,source,definition,sales_per_share,EBITDA_proxy_per_share
+2021-06,Sitel,Sykes,2157.0,1.2,10.3,Trailing,JPM and R1,US CX and IT services. JPM excludes SBC expense. R1 supplies EV and sales and separately shows 10.0x adjusted.,34.12832187047799,51.46687557489462
+2021-07,Webhelp,OneLink,,,14.8,Trailing,JPM,Digital CX. Estimated trailing adjusted EBITDA. No separate adjustment detail in table.,,73.76258527690253
+2020-10,Teleperformance,Health Advocate,,,13.5,Estimated,JPM,Health navigation. Post IFRS 16 and FY20 estimates. Separate from trailing cohort.,,67.32160247410025
+2023-03,Concentrix,Webhelp,4800.0,1.6,9.6,Forward,WH,USD 3000m sales and 500m adjusted EBITDA estimates. Announcement EV includes net debt. USD per EUR 1.08.,49.20317900321983,50.178553115922696
+2023-04,Teleperformance,Majorel,,,8.3,Forward,TP,Offer EV over 2023 consensus EBITDA. Lease and adjustment bases differ from Webhelp.,,43.442375650068534
+2018-06,Teleperformance,Intelenet,1000.0,2.2,12.0,Legacy,R1,India BPM and automation. Outside five-year window. Context only.,62.20652895581255,59.88969924009761
+2018-06,SYNNEX,Convergys,2767.0,1.0,7.9,Legacy,R1,Customer experience. Outside window. R1 adjusted EBITDA. JPM alternative 7.2x.,28.512680453411086,39.57583040049041

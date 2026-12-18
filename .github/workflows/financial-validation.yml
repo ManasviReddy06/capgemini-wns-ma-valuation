@@ -1,0 +1,62 @@
+name: Financial validation
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  financial-checks:
+    runs-on: windows-latest
+    timeout-minutes: 30
+    env:
+      PYTHONUTF8: "1"
+      STREAMLIT_BROWSER_GATHER_USAGE_STATS: "false"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.10.11'
+          cache: pip
+      - name: Install pinned dependencies
+        run: |
+          python -m pip install -r requirements.txt
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          python -m pip check
+      - name: Rebuild omitted simulation files and validate evidence hashes
+        id: bootstrap
+        run: python -m validation.bootstrap
+      - name: Check financial datasets, valuation, merger and dashboard with pytest
+        id: tests
+        run: python -m validation.validation_engine --coverage
+      - name: Publish calculation failures and skip reasons
+        if: always() && steps.tests.outcome != 'skipped'
+        run: |
+          Get-ChildItem qa/validation/*/pytest.txt | ForEach-Object {
+            Get-Content $_.FullName -Tail 60 | Out-File $env:GITHUB_STEP_SUMMARY -Append
+          }
+          if (Test-Path qa/validation/*/pytest.xml) {
+            New-Item -ItemType Directory -Force qa/results | Out-Null
+            Copy-Item reports/MODEL_VALIDATION_REPORT.md,reports/DATA_QUALITY_REPORT.md,reports/RECONCILIATION_REPORT.md qa/results/
+          }
+      - name: Generate coverage and dashboard smoke evidence
+        if: always() && steps.bootstrap.outcome == 'success'
+        run: |
+          python -m coverage xml -o qa/coverage.xml
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          python -m coverage html -d qa/coverage
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          python -m coverage report
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          python -m pytest tests/test_platform.py::test_app -q --junitxml=qa/dashboard.xml
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: financial-validation
+          retention-days: 14
+          if-no-files-found: warn
+          path: |
+            qa/results/
+            qa/validation/
+            qa/coverage.xml
+            qa/coverage/
+            qa/dashboard.xml

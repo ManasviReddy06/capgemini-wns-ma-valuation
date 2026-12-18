@@ -1,0 +1,230 @@
+path,extension,sha256,check
+AGENTS.md,.md,7550cab03dd2695e18a49c0480a3e41d96b42366df082d62c814d1a796f2961b,local links checked
+app.py,.py,6b404a06824e6d8539b3134a6bb3393e7bb931784bff2d96ddb9cfa6ec8226c0,"15 functions, syntax checked"
+ASSUMPTIONS.md,.md,4882c1d045af55143bbfcb0f2bc0efb43fe672139d893cf9fd03703dad17e6d8,local links checked
+audit/baseline/app.py,.py,baf2b2c62e14eb66976ff17770dedbeac1ef208b021a91eb8ed54a88aa7cc147,"15 functions, syntax checked"
+audit/baseline/outputs/merger/Capgemini_WNS_merger.xlsx,.xlsx,8960777b48398bd89e299354525b1b85e9f19b2b119f4d996f4761bc8db5bc1c,"CRC and XML pass, 16 sheets, no cached Excel errors"
+audit/baseline/outputs/valuation/WNS_valuation.xlsx,.xlsx,8c5aa5e152946ed82685746d80320916f30023d350b0737e16dddcdee92e6359,"CRC and XML pass, 9 sheets, no cached Excel errors"
+audit/baseline/src/merger.py,.py,0b29fe424d276d11c96bda30dcbeda4c9dff0af070a2ed2006344736064123df,"7 functions, syntax checked"
+audit/baseline/src/merger_excel.py,.py,d09b97387e31f330c3cfc9ca31ad4eb975e07e108ef8f0e3a07701c1714abc90,"3 functions, syntax checked"
+audit/baseline/src/platform_model.py,.py,6149266f097feb659a62f2520b812a3fc5ad90af9e74f92e5e6d1a9d339dbd33,"5 functions, syntax checked"
+audit/baseline/src/risk.py,.py,588287da4e0eee510be46bb64001c24662b62fd2c7b82b669b15c8818f726357,"6 functions, syntax checked"
+audit/baseline/src/valuation.py,.py,69b6de6834dfe3ed2aa5e79a40c33e7cc7566743008bdd2c64fcf0ef9ab689d9,"6 functions, syntax checked"
+audit/baseline/src/valuation_excel.py,.py,d73ba2dd9c8c819c642d495ef69aef85cdc8c95c844571e9ce14b3fcf09f264d,"6 functions, syntax checked"
+audit/baseline/src/verify_merger.ps1,.ps1,5961a587a6b27579f1bca76c9a0967fa5ee8b7e39ddaf193f1c2affa32b28b7c,file digest
+audit/excel.ps1,.ps1,4f4572d5c413b1d699350591eb6dcbaf655b1038910018c61ed0e931ffdb8eef,file digest
+audit/recalculate.py,.py,6699cb2a85b8ab54057e719103567a3c85d894dd86b1a5b1490ab459e4843a77,"11 functions, syntax checked"
+audit/recalculation.csv,.csv,d751452d79463ab7e551a49e1058bfce3fd32ec6b8efae8cf284905f834655c2,"1232 rows, widths {7: 1232}"
+audit/REPORT.md,.md,f5b4593b70676a24b634e8a15697a09a6846ffa3f48516c3a5d9f98bb31dcb13,local links checked
+audit/source_screen.csv,.csv,594b410d089e4de0df2bbc2e7554edb296f8efb3dba33fd9a8f2576f1e80d1ac,"432 rows, widths {6: 432}"
+data/gaps.csv,.csv,7bcae5a7d424d68f8ea6fd38057606d2ebf7e7b1828273baaeef7ebe1691c235,"10 rows, widths {9: 10}"
+data/manifest.csv,.csv,e7bebbf2e139e43344254b37d8daa9d6e0889626517449427c39ac5c9b1ba9c4,"9 rows, widths {9: 9}"
+data/original/cap_extract.csv,.csv,4b85530eec8ffcae4c33e6e1c9ca5e6127fb13057ecf46a35833337a185978e2,"220 rows, widths {6: 220}"
+data/original/documents.csv,.csv,15638fab0208e45b98707cf6f613a8791dfaea80774345ad32b1279e6cc59a95,"9 rows, widths {4: 9}"
+data/original/facts.csv,.csv,fc858448fdba4730a4e1974b19d44c31b8a1bf484f5189737ad1cf5e5fc4394f,"671 rows, widths {20: 671}"
+data/original/merger_cases.csv,.csv,81622169d50ad0e6ad567e6a7c67fa6ec3312b0b5738dc24629ae0cb49f0d8b7,"14 rows, widths {9: 14}"
+data/original/merger_evidence.csv,.csv,a0a166811a91895304b6d2c0e6e02a4bc6cb1ced5869b55e0a729ae9ea6e7ac8,"10 rows, widths {5: 10}"
+data/original/relative/balances.csv,.csv,0dec0466ab63ab431ef52d24d2dc79136641015e2d6806e79f283e2ee1e330a5,"6 rows, widths {11: 6}"
+data/original/relative/deals.csv,.csv,b8319c7f30989463daad75ed636c6c268913aa7a9bb235481647cdccd291f7f9,"7 rows, widths {9: 7}"
+data/original/relative/flows.csv,.csv,f0f36e5d48be4d2e0a5e7bf36c737a45174b1a878037a293d937dc424b2dcaf9,"18 rows, widths {13: 18}"
+data/original/relative/prices.csv,.csv,d63da4368a0bf92e90304e9a0b553a4d5f425444306c8767dfa55753956fa422,"8 rows, widths {7: 8}"
+data/original/relative/screen.csv,.csv,38a60ec98873d82afaa1f185568b4ec307ec6ae678ecde509aa8a3749562364b,"10 rows, widths {7: 10}"
+data/original/relative/sources.csv,.csv,9efa455862cc627bcaa384e959b903272866b6afaeff39ee4438380d39833bab,"20 rows, widths {6: 20}"
+data/original/valuation_cases.csv,.csv,7ba3a4a5e782e0f2a3181c1becf9df4faf2bc0c0fe007da684ef0572ab0936c2,"3 rows, widths {12: 3}"
+data/original/valuation_inputs.csv,.csv,a73ed5b9dac8c13fd6b7703e720d058eca8174a074e57f9a37ca2a5fdc0e03bc,"24 rows, widths {5: 24}"
+data/original/valuation_sources.csv,.csv,9424d2e103a7342651570604df688102ad9a4ff063c991e9ef2da232dee66104,"9 rows, widths {5: 9}"
+data/original/wns_extract.csv,.csv,b4fd64b86366b786fbc6f0cc97443d906f5b97cfc9a6f8299c6169c6bbc4130f,"290 rows, widths {5: 290}"
+data/post/checks.csv,.csv,9dc15c3a01fd948abd70922dca8e373c85750823fc81224e0b1ebd826a846943,"9 rows, widths {2: 9}"
+data/post/facts.csv,.csv,53ddecab366272847547e2231d9c3d97fa1453bee2db700d9b68c033c0e8912d,"101 rows, widths {20: 101}"
+data/post/matrix.csv,.csv,7ad246c9b399efe652fc60ae6282c32557ec89ab14b2b4b3a7cbb1aa5d64fcbc,"25 rows, widths {5: 25}"
+data/post/primary_review.csv,.csv,4c229b2263032e6a2a3f3b72b15f731b206e59b495a35b101a950f53ad8448c4,"16 rows, widths {3: 16}"
+data/post/sources.csv,.csv,b3b4f72fce1c9601b2768083e2fe2a05ac21f7aac49a5261f412578200d111f6,"19 rows, widths {5: 19}"
+data/post/variances.csv,.csv,f11f25ee71e8645bc1cda055fada476d99df44cc3fd0d202c4453f52e91389df,"11 rows, widths {7: 11}"
+data/post/verified_review.csv,.csv,1454eab81759978303883d2f5c5dc96b2d7bd3dcac386ec1144bbf17ec83fc62,"101 rows, widths {21: 101}"
+data/raw/betas24.xls,.xls,cd3f0356e71588d974bb2cb16f5398aec576992e3dfe49e959e54d77c329d636,file digest
+data/raw/vebitda24.xls,.xls,87d552f4cf6f3febeeaae2e668ace009a025d56ca8979e0193faec51f094b215,file digest
+docs/collection.md,.md,f01ff0fbda7b70f2fbe62991492a876bb6aea81e2809090e547af3e6eded7166,local links checked
+docs/dictionary.md,.md,150e394207c90224a2cfd6c14b270d2b594d865cd5d3c220c84f14c601bde577,local links checked
+docs/merger.md,.md,68735f48923d0ef9496b018c55d3575e44a4650c1170cbd27b1da9a6f48a3122,local links checked
+docs/methodology.md,.md,e3d323186d37255d59cd9b12df5bde3b0ae0ec86f7e2c0a1aa1fa6a70143530b,local links checked
+docs/phase-01.md,.md,0f4b8fa676bf8c133032d95b1e75a5a915c8fcb8d4feffa5eee20c3a60a7fbda,local links checked
+docs/phase-02.md,.md,92e5f87ef032c485990bce71db9ade3552cd9e78832f14267e4c2e98fb1d8867,local links checked
+docs/platform.md,.md,eaec58b438c6a31a0263baa0b8d7fe520af930af0f66bfdc8588afdefd640897,local links checked
+docs/publication.md,.md,a049764b59036cf0375946924818f0e96ec66bd938e5fb33a96581fa8df7fffa,local links checked
+docs/relative.md,.md,d9a5e22e115a7a9eb702a7fcc618eea4ee5d5cd147919c3d3260f30f2e9d09dd,local links checked
+docs/retrospective.md,.md,17cf8394b511f3d7ad720c552c7b6ff0f1938d96c3dbfbadd91e25fb47911764,local links checked
+docs/risk.md,.md,04723721f8e991d07528ee1eed6e4edf9af183be09110779765b7cea0ba8ae23,local links checked
+docs/valuation.md,.md,6ad16f29d9e094af64eabce3a49e9e3f8fc828042b57cc52f22ebeba90ae83f8,local links checked
+outputs/checks.csv,.csv,5cd38a02ffdff49ea0454057b1f78314d687287f4e78dfc2e6b73d45d71cb549,"10 rows, widths {7: 10}"
+outputs/data_quality.md,.md,800153d4d4e546d10e28bae8150665d2214ffccc12f64cc9f615aa43630890db,local links checked
+outputs/excel_recalculation.csv,.csv,8e80e57e578ef1eab6d461cafc21a69c53278e25b47c96136367372d5c646a4a,"308 rows, widths {4: 308}"
+outputs/Historical_analysis.xlsx,.xlsx,cc69c3f0d48a54f3eeef155b00871a8e4e4b900e47872ff0196329f9af8499f3,"CRC and XML pass, 4 sheets, no cached Excel errors"
+outputs/merger/Capgemini_WNS_merger.xlsx,.xlsx,1393dfb0f42dfd0ad6ffcadd9180dd77873bd003a72fddc40a6939efa8dedc25,"CRC and XML pass, 16 sheets, no cached Excel errors"
+outputs/merger/excel_validation.csv,.csv,f8a17f1a2131f7a0925a60948d6acf98169f4aaaf7fe2a0206b3d89a875cfd5f,"3880 rows, widths {4: 3880}"
+outputs/merger/ledger.csv,.csv,9815237076e7dfe28875d9c74a6afa56048abe3af7a3d2ca22d512ef99eacb62,"915 rows, widths {13: 915}"
+outputs/merger/results.csv,.csv,d33d28403f43ded3bb0a9d1181bff5be3eb00fc8c9247f60b0e902174a5c1e94,"5 rows, widths {20: 5}"
+outputs/ratios.csv,.csv,3800f043d4892b214cffe575405c349a36b1fb9d7002b6dc924fb9e9c10b5f03,"10 rows, widths {12: 10}"
+outputs/relative/deal_statistics.csv,.csv,680d16e9db08fe45de090ff0a2bf93ecc5177dba4548b575a94399d30140f3ef,"6 rows, widths {9: 6}"
+outputs/relative/football_field.csv,.csv,66ce14740d40527b97e76322ef159daf76a5d9756906a4f3aba2a86b459c0b9c,"14 rows, widths {5: 14}"
+outputs/relative/football_field.png,.png,921e7215caef24127a46b806f928bb538ff01408158670c7bf88dba86f22e3a9,file digest
+outputs/relative/prior_session.csv,.csv,22c12aa1144da589aefd94e6141da1e16e576fc4b375e9efd74b2d20c9ba9245,"10 rows, widths {18: 10}"
+outputs/relative/Relative_valuation.xlsx,.xlsx,2166facbf8e4c34624be21a4b41b0e4dbac14c64893391a455c1deadd73bf47f,"CRC and XML pass, 10 sheets, no cached Excel errors"
+outputs/relative/screen.csv,.csv,46630e6673d396353055e670b5c471aa99c471b72557dd0e06e682bdff004b7d,"10 rows, widths {7: 10}"
+outputs/relative/statistics.csv,.csv,06ff3ad8fdf8a27f407a4ec45fa046afa29ce2bac5dbd91f1061736db927b408,"10 rows, widths {18: 10}"
+outputs/relative/trading.csv,.csv,87a27c19c3a37f9a68f497886ff509dd5097b0be8c530ba4d723e3f3f16001d8,"6 rows, widths {25: 6}"
+outputs/relative/transactions.csv,.csv,cfa52f6cbd7d210b09a3bdc4e31d2d96601614683523d183c78225d0869b5b62,"7 rows, widths {11: 7}"
+outputs/risk/base_check.csv,.csv,7bdbac6b7dfcf5069ad8d69d0883fa1a595da3c40b79356a56d30ff2bc9c06ed,"12 rows, widths {4: 12}"
+outputs/risk/Central_latent.csv,.csv,0e695909782cb1dd4ad846cef7aa10e4100fbac2319cbcfa1e2b8539e0a8f981,"12 rows, widths {13: 12}"
+outputs/risk/convergence.csv,.csv,52d1315acf7e064e42c92b8ec505e911c42a0ea34352f4de877984ef9e99011c,"8 rows, widths {23: 8}"
+outputs/risk/draws.parquet,.parquet,7fd6237188535be08d019cb3418e2b7946d138762b01e0b257914e18f654a764,file digest
+outputs/risk/drivers.csv,.csv,dca6de10f26522c1ee2c42bd162d15be35667e98c767b21d503639a3d4730512,"12 rows, widths {7: 12}"
+outputs/risk/Independent_latent.csv,.csv,1d6c79436666d873d3529a95c48fe744c2a84162a762294e5a02a3b46fdb5a87,"12 rows, widths {13: 12}"
+outputs/risk/risk.html,.html,1589e5be87caa219ae92c19b6a1005a9dcf27e114a8cd5e3e09bf2824dff09e8,file digest
+outputs/risk/spearman.csv,.csv,2bca442eaf74941472dc5c5eccc04962475b3ca8c2a94a9ef4d86ae485f04b69,"12 rows, widths {26: 12}"
+outputs/risk/Stress_latent.csv,.csv,e32197deb38eea78fc272e3950d22f19b80c8b74ddae055ef4d408366a619a0d,"12 rows, widths {13: 12}"
+outputs/risk/summary.csv,.csv,7191dd117b355f6f2fc56326f458816f65ca516b3b920198e4ec1fd08ce5173f,"4 rows, widths {24: 4}"
+outputs/risk/tornado.csv,.csv,8ee947351fbfbe915924ab40b4fe7d8ab3c5533f81cc1f2609ed322edc259ad6,"12 rows, widths {3: 12}"
+outputs/risk/Uniform_latent.csv,.csv,0e695909782cb1dd4ad846cef7aa10e4100fbac2319cbcfa1e2b8539e0a8f981,"12 rows, widths {13: 12}"
+outputs/source_register.csv,.csv,9f18be328eb572ed3de70b1dfee70b592471770ddf0a0d7887e5026c97d97bcc,"671 rows, widths {30: 671}"
+outputs/statements.csv,.csv,d68b832b73037789fa611bf5ac8161552a0e7ef2cd4038c1b76da16f3552119d,"10 rows, widths {75: 10}"
+outputs/valuation/football_field.png,.png,55a19b5cbc26f04143b85067db596ad91324d8f9cb669954cd811234668a3581,file digest
+outputs/valuation/forecast.csv,.csv,8ae148a7e37c03923cfe1fd731b37e9cd129ea160ddd63475ede479085215139,"18 rows, widths {16: 18}"
+outputs/valuation/reverse.csv,.csv,e92901d6d64c0e27c941b90751f36c0a1f7be54e3217c7ba7172de984eb4b6ac,"1 rows, widths {2: 1}"
+outputs/valuation/sensitivity.csv,.csv,feded78599c35642c9827e1173c035c63414004dd9df47a7fe5425084b4793a5,"50 rows, widths {6: 50}"
+outputs/valuation/values.csv,.csv,1cb256460bb808c51b4cb2e645f772565d9f4c36ca02d7dc482161a0df9374e3,"3 rows, widths {26: 3}"
+outputs/valuation/waterfall.png,.png,049a81543903ef17b746700d52bb5c60538f4ada34e56e6885febd9989d14969,file digest
+outputs/valuation/WNS_valuation.xlsx,.xlsx,3cc9a5b575d931e83de1a9cbee61a1bfbf8bd42d0bb9d915b0f8ca4bc6c1ad45,"CRC and XML pass, 9 sheets, no cached Excel errors"
+outputs/wns_overlap.csv,.csv,5aadc58102691259b34b7c901ea86b19ab593d066d5b6630e7c38f5951b0d499,"53 rows, widths {9: 53}"
+PLAN.md,.md,5e588f7063f20a28fa1d543244f1397876eae11e959d690fdfabf26f21bcc958,local links checked
+PROJECT_STATUS.md,.md,eb4cfe4651cba080040d3b6cc03a5105a9c5a602f29b47085eae4785b5cb3927,local links checked
+README.md,.md,b58e7f7b1435919703b07bcc6be0a69c49aa557d130ddf1f6dfc5891b47ea620,local links checked
+release/Acquisition.xlsx,.xlsx,0cac64cd71567e1543de88a43cc694e8b3ad15ab9438a6ddc2e367e8bc46efc2,"CRC and XML pass, 40 sheets, no cached Excel errors"
+release/Board_memo.docx,.docx,e0a86e6f5ed53dd1ff67bad34a1dec7e030b3a7f9cd99595233203647007034b,CRC and XML pass
+release/Board_memo.pdf,.pdf,74ccc0fdd54e1b9b6a83654d0468698eb0d56e24bfbd29dffd736fc1da6e647f,"2 pages with text, three headline figures found"
+release/Pitchbook.pdf,.pdf,dc91d481d91048054d4dbf3c647cfffd7a3c6855b34a6935c0ae234fdce0b8d5,"18 pages with text, three headline figures found"
+release/Pitchbook.pptx,.pptx,7038eb6b314b9352ea15b033b0df5caa113423637340c34eae2f91837089d610,CRC and XML pass
+release/Portfolio.docx,.docx,9e8d031c89286ca8c4758c49df979dec204a76a165f44772caa0c9e34afb7dae,CRC and XML pass
+release/Portfolio.md,.md,96afa7e102992b5da53476b44ed0d48e8eeefc7dec401021a3e6edd84702e807,local links checked
+release/Portfolio.pdf,.pdf,30e6ad427305c9576acb98eed28e1ca859cdd2dcf87f0c907b95f0a0aa93e252,"1 pages with text, three headline figures found"
+release/README.md,.md,7897183505b44c3bf8dd7f0ba897520481d9a267ff52410f483e1834740607f1,local links checked
+release/Research.docx,.docx,a11b44571356a380b6c51b9e1980aff772dbfed3a3d7ae2fccb71c96208616fe,CRC and XML pass
+release/Research.pdf,.pdf,33e8874c779818c423a57295883f12b4d01db6335e5d0dd0deffdaa54948b3e9,"29 pages with text, three headline figures found"
+reports/controls_after.csv,.csv,3ca6f5015a4d3ca4dd731e1a815bd3743514c39fed144f30bd4230361244f6d8,"13 rows, widths {6: 13}"
+reports/controls_before.csv,.csv,2eacb1edafb8043a044f2d3fee359c5505b9353d334874fb26e8d15e7789ba90,"13 rows, widths {6: 13}"
+reports/CORRECTION_HISTORY.md,.md,e3cf462d2433ca27d954bac524666fb1db88299301c7bd585511274fc64a1593,local links checked
+reports/cross_after.csv,.csv,96861122dc6d87f62fffb9395cecae76acdd90dd6649a9c93a68ae80343009d4,"9568 rows, widths {7: 9568}"
+reports/cross_before.csv,.csv,96861122dc6d87f62fffb9395cecae76acdd90dd6649a9c93a68ae80343009d4,"9568 rows, widths {7: 9568}"
+reports/CROSS_PLATFORM.md,.md,b133dbb0d30520dab81a8df5eecb8b8e625afa887dc04810916d7b7ae0a05ebc,local links checked
+reports/DATA_QUALITY_REPORT.md,.md,14e33ecc2f53fba1f7c6cf433d166aec743df7ae89d4b7b838f6df575f4aae09,local links checked
+reports/ERROR_LOG.md,.md,8561477072c5bb6793ef9472a8e38d7d3aee5b680c52fd8e5c4de1dfaeae22fb,local links checked
+reports/Excel_Python_Reconciliation.xlsx,.xlsx,2c6b548f315182ba1dd50b558b40f7b6a2b21c6ceca62ac791a183d4032c484f,"CRC and XML pass, 11 sheets, no cached Excel errors"
+reports/FINAL_QA_REPORT.md,.md,271901e2bb42dc736c7e3bce451fad33ed6a079af82eae7a08dd4d8810a47b50,local links checked
+reports/FINAL_QA_REPORT.pdf,.pdf,d3aa5702a95c42b25c0aac90ad92aa367f4c756d0b1aa0967396946225b31d2e,6 pages with text
+reports/Financial_Source_Register.xlsx,.xlsx,d94b332cbeae3214cd1aa14e926d12f667ab4e0fbcab3f897bfc427da8095c4d,"CRC and XML pass, 9 sheets, no cached Excel errors"
+reports/FORMULA_AUDIT_REPORT.md,.md,dca7bd09a4f3c02b1561647c7795c17a18c1ba8a1d542b2699c9d9b6c9faa2cf,local links checked
+reports/formula_exceptions.csv,.csv,13dff78a14740ae11321767d53cb90d5e95d4dd4939d6ce650dae9cf3de12718,"110 rows, widths {4: 110}"
+reports/FORMULA_INVENTORY.csv,.csv,5c231d37773e4d1f6440a745e99d193a4f4e3ba66def5ec4eca4023a4700db11,"103 rows, widths {11: 103}"
+reports/MODEL_VALIDATION_REPORT.md,.md,6cd5a7159d5f91030d3a63e6042f403de6bde65eaa66d1292d2cc380cc6bcf9e,local links checked
+reports/RECONCILIATION_REPORT.md,.md,db5fccccdd284c7f4c37129dfea343275d46a519447af5f09afbf7fd3763912e,local links checked
+reports/Scenario_Analysis.xlsx,.xlsx,34c60ea57d1e69131d322a5003ff1dbe2808151885afce7a7225010f04b5f41b,"CRC and XML pass, 11 sheets, no cached Excel errors"
+reports/stress/annual.csv,.csv,f48582c9c4f8e2d4ea8b9cf20c61186ef5740a2a8c412d108a904174788d0529,"140 rows, widths {17: 140}"
+reports/stress/checks.csv,.csv,fb852f552b095803a27ddc561e036d52991018925ca1ff031476784ebaace399,"48 rows, widths {4: 48}"
+reports/stress/convergence.csv,.csv,199ba3ffcb4eccbab2c3bb20319197fcb30b6b957165663f449210268273315a,"16 rows, widths {5: 16}"
+reports/stress/Distribution.png,.png,11aa4e7f5eeaff61fd5aa9e1eafbf409de3645f2d4e1bfd23f20a1a56cad77df,file digest
+reports/stress/distributions.csv,.csv,dca6de10f26522c1ee2c42bd162d15be35667e98c767b21d503639a3d4730512,"12 rows, widths {7: 12}"
+reports/stress/Economics.csv,.csv,1242e7e76ba35759ba5a7092404755c3524edffcaf4afd9cc525b7477322d4ff,"7 rows, widths {8: 7}"
+reports/stress/Heatmaps.png,.png,3121a7427e63fee78da9d91750ca0a9acd9f35d19f3613753b938d253cdcc6da,file digest
+reports/stress/inputs.csv,.csv,1f08edd65da45a08c0016c0c540b28341600ae5bf98acc345746b396e0b0de66,"28 rows, widths {24: 28}"
+reports/stress/npv.csv,.csv,25123069d65c2265f97f14c24b6707c0c40cd8b10059394485f1569730bbbc43,"100000 rows, widths {1: 100000}"
+reports/stress/Operating.csv,.csv,0090e4da80eed903599f8cb12860a8958c008daecbc184b2053424e43a1d7a1b,"8 rows, widths {10: 8}"
+reports/stress/ranks.csv,.csv,abdb2e722fc231171c17f852655602b59d22595b8a5bc41b32ff55dbcf216f2b,"12 rows, widths {13: 12}"
+reports/stress/README.md,.md,20652bfcc7f64a97d55a9f537ee055754f3c796926981d455e44bcd2ffc7b1ce,local links checked
+reports/stress/risk.csv,.csv,59ee228037f25ce2c0286174908f292ee39c6ca3e98129e841f6fe5ff10b94d5,"4 rows, widths {24: 4}"
+reports/stress/roots.csv,.csv,796194c2dbff00ceca4fb9dcbca36af3caa54fdc2bb95dda60e7f43a7a0295cc,"9 rows, widths {3: 9}"
+reports/stress/scenarios.csv,.csv,86f704f6de390a8a010520e52fa3684ef0762e84b77dc2849465f6cdd8b12cf7,"28 rows, widths {21: 28}"
+reports/stress/tornado.csv,.csv,489ddbfefeab74741d4a4a7b4bdf3376ec9af0503b9e7af8da55ef8e979d086b,"12 rows, widths {3: 12}"
+reports/stress/Tornado.png,.png,fa65d9709be77987d3ff07816c080d0990dbda3f1ef26f01642c2a4bcc20fbae,file digest
+reports/Stress_Testing_Report.pdf,.pdf,ac3366fdf7e28b743b9916459479cdfefc798c198369d0670738d3b9fb262e67,8 pages with text
+reports/UNRESOLVED_DATA_ISSUES.md,.md,190d634f46aa91dd4e3711a1d0d370f79af6799f407cb280a3628659f42117e7,local links checked
+reports/VERIFIED_FINANCIAL_DATA.csv,.csv,7dcf9189f28097d731eaba117632ee67d9b2e31ad27d0f4189e2be7b2124d08b,"1028 rows, widths {21: 1028}"
+SOURCES.md,.md,329afbfbf4c390ba5f4795af2ce76e48ba8b455d11086496c37a4c1e0b262c0d,local links checked
+src/__init__.py,.py,01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b,"0 functions, syntax checked"
+src/extract_cap.py,.py,df2d467b7e185ed90afe255016a2e71348648848defaa69d4e6ccd1da3779c1d,"4 functions, syntax checked"
+src/history.py,.py,d34bf2d3041a2945c83a9008e908849ccfbc5db354ced6c266a7d6c9611b80f1,"3 functions, syntax checked"
+src/history_excel.py,.py,d0505c2d9de285c80f04a92ef3d62a07ca4fdcdf565e19e23fa9489e27e5e51c,"4 functions, syntax checked"
+src/intake.py,.py,ebfdfde2b1f87135ec3c9cff1f2558084b80d1ffcb2a1518d5417a7a65386858,"1 functions, syntax checked"
+src/merger.py,.py,64305b2e71cb9a82a0d842544ef8b6b4ba5308c96a043c2f3597d3357ad32b82,"7 functions, syntax checked"
+src/merger_excel.py,.py,96f4227c1fb44847d83748de9e044fcea9c5041b774258a419a01d72afef645b,"3 functions, syntax checked"
+src/pitch.py,.py,7ca0949c47f99926a6b0011fbaff0e21bdc85f5d9bd1cddaccd4adbfa528511c,"8 functions, syntax checked"
+src/platform_model.py,.py,cbd771c5dd431fa987fea24f45edcb6360e481618a3276d06867d07cbdfa6ff6,"6 functions, syntax checked"
+src/publication.py,.py,9ee3c48d4b32da9a68bb4ab479660073415543a9e2a23fa47b7d188a4b5b29c1,"19 functions, syntax checked"
+src/publication_review.py,.py,a3ff978c5483fd9fc4bd26ed8891add6197462ca50d9e4eb21a14e3a37f7478b,"0 functions, syntax checked"
+src/publish_excel.ps1,.ps1,2992fb0f7f9df121baa432c7d78d0b6a27a13f78098e8b3d70a9ed7a8807f2fd,file digest
+src/relative.py,.py,4d93646a0d8e3fac864e5ff49924ec3fa091ec7323491a0520125a8dc72c8589,"6 functions, syntax checked"
+src/relative_chart.py,.py,54f4cd0019b77df2e66e2aa3f9a90a26710b45fa59894bcefa5732b0443f4e80,"3 functions, syntax checked"
+src/relative_excel.py,.py,1d8c0bf727ce0f1d7cb7b134fba45b9bbf41254865e16b98fbebe34c7d77c8ec,"7 functions, syntax checked"
+src/render_release.ps1,.ps1,357def37c51703b62d4f82dc5eb9f1e3f44798ca5d0875e3b27f968e8b941e97,file digest
+src/retrospective.py,.py,4c58eb1e64c9f6fc90a3061b18c15d4e213a076e50553febc08fe0c9e3685a73,"2 functions, syntax checked"
+src/risk.py,.py,d3c57e7abfeb46f00c7b32a5aa9d7fa00fcb03759aaf573689d8c7ef7110e6cd,"6 functions, syntax checked"
+src/risk_plot.py,.py,e4a1c6012b54c5475c9cbe4fb4ee036e2a131e1b6a76f9eb430c3f6d8949c81b,"2 functions, syntax checked"
+src/stress.py,.py,3611428e9727e32f1b3b4fcd12c9f9a1166012decfff97631f3d30c1521c857c,"5 functions, syntax checked"
+src/stress_book.mjs,.mjs,3cf19b10b37ae04fa8f3ed4013f934948dbf3e317146dc0874f9b2ceb8de6806,file digest
+src/stress_report.py,.py,15274df0c57f49693c5abb800a6dc962c70be74b25ccf4c0851db7b58fcff29c,"6 functions, syntax checked"
+src/valuation.py,.py,6100b21c69f719e2998914df48c41d9928c3b84b16e39abbec5510698146db13,"6 functions, syntax checked"
+src/valuation_excel.py,.py,06a555da255dc4ea514553fbcd7ce1772053b6710b4e84b17ec4fa1f3cddc9ba,"6 functions, syntax checked"
+src/verify_excel.ps1,.ps1,475e314d6db0b6778ae4c52f1fa415a43981555db2d386db126687ff9034d75c,file digest
+src/verify_merger.ps1,.ps1,0d5eb19b932e5fcc608a5f8a1c3bb565531d26e930ed4f4a3ed181661418282e,file digest
+src/verify_relative.ps1,.ps1,b3069b35b092686d16e71977d46a29913c6008f017e383131ff5eb89cb75a962,file digest
+src/verify_valuation.ps1,.ps1,7a3a3322b4c8ecb31aab9e3d282827c2d3b089a90584f387c14592b6f3536921,file digest
+tests/test_acquisition_premium.py,.py,409ab86722967a6988419f25939f94ee37a9277f6e5518bce502ba6588684301,"2 functions, syntax checked"
+tests/test_challenger.py,.py,389f0e72a6a3bc6e0bdbe3513182ec781e1ae632f5d18608f533287507542114,"8 functions, syntax checked"
+tests/test_comparables.py,.py,ce65a0d32f3835ccaba95988af2cbc4a9621c4cb418cac1a6ff68301e1953e86,"1 functions, syntax checked"
+tests/test_cross_reconciliation.py,.py,21e086e4c0da7fd81044ace2aaa9f954bddef512fb99017b88f24a645b89f365,"3 functions, syntax checked"
+tests/test_dashboard.py,.py,f70c51bafb518c10c952e4fa272413f22da0ed5e2632f179785fc132a8cc5871,"2 functions, syntax checked"
+tests/test_data_quality.py,.py,37a5ce0a7b35010f7c7d1be17af13e00342a050fc480ae51abe12379d7af64aa,"4 functions, syntax checked"
+tests/test_dcf.py,.py,e84a4e3d140cc0e01254e734951c7828f067a6688fa10a43ff5af1b42565431b,"3 functions, syntax checked"
+tests/test_end_to_end.py,.py,06f5dd4e28dda1aa3ac709f6a5673e7131ccf7fef3345b10c7aae46010f7b0ae,"4 functions, syntax checked"
+tests/test_eps_accretion.py,.py,657cc9267bc2ad11f7fab475a85c23b59f1445275dd2efa3b14a9f9c18b09a2f,"2 functions, syntax checked"
+tests/test_excel_reconciliation.py,.py,afbcd8fa96610fb35c48afa446656afa03bd21d510822416d073f92b40288bf2,"1 functions, syntax checked"
+tests/test_financial_ratios.py,.py,89bf1863038f6368981d294b565c6b7ee29d86704f50a2aed41085781a059334,"1 functions, syntax checked"
+tests/test_financial_statements.py,.py,2a9e55477cd6cc28762b4380ff515f5ea8fca3aab4f30a9a26127a9fee76737f,"2 functions, syntax checked"
+tests/test_financing.py,.py,3a4eafd95147474d46993abf03783d5c160589f54eaa48173a1479467bdeb432,"3 functions, syntax checked"
+tests/test_history.py,.py,37d32353238f4a75bd26690c61c7a86ee00d5e69af1b862b8d88ee2c3fc0226f,"7 functions, syntax checked"
+tests/test_intake.py,.py,7cdeb8b9c5393f920281311701197a52de20a935a8b16b41bf271740708ed962,"4 functions, syntax checked"
+tests/test_merger.py,.py,a25f8854cebf115bfc667e181a94e911794b1d5fa75bdf42e4f3f668c73d3d85,"6 functions, syntax checked"
+tests/test_merger_model.py,.py,2fbe040320b333010df6373bf5b0aeb8785e457452179667d3b91cf05be1d309,"4 functions, syntax checked"
+tests/test_monte_carlo.py,.py,eb8d245c8875a57596c8f10313c6c730145af05d1f76f2bcb4a0ca80714eaadb,"4 functions, syntax checked"
+tests/test_platform.py,.py,bb7ebb81ee66d98800886eb572dc04b7c48a6407e821b915d73ddf9f0648e003,"5 functions, syntax checked"
+tests/test_publication.py,.py,860b4d0482edb00dc323909a0343b19abc71c3c015f27a1b4645a90f530e9dbb,"4 functions, syntax checked"
+tests/test_purchase_price_allocation.py,.py,d4d7fabb8778961e509df22a99dc3670945176b51fc8975d44a6c5dd243bb5f3,"1 functions, syntax checked"
+tests/test_relative.py,.py,71b3057d727399783c79534bc16e136fe1d523b2338d937430654dcded7f25ad,"6 functions, syntax checked"
+tests/test_retrospective.py,.py,7736aff4113c02c498ea15e86d820f69442bda88cf510faf99726abf132f460d,"3 functions, syntax checked"
+tests/test_reverse_dcf.py,.py,87cb1c755c9ebee608f4d7e52850c008b4d9d372e47a2442b91f6b7093040add,"1 functions, syntax checked"
+tests/test_risk.py,.py,1738fa3fed7a6100c56128fd1d476d48f34b91a5bda540f79866ae84bf68d5ed,"6 functions, syntax checked"
+tests/test_sensitivity.py,.py,89e287e0b37c4649a5ab791de12340b31481325bb5675a533fe13304e5ef5e90,"1 functions, syntax checked"
+tests/test_source_verification.py,.py,5f5051395ef6f4b0c042a109eb73f73b0acfcba31285875cf94c15e4b0ec4d88,"4 functions, syntax checked"
+tests/test_stress.py,.py,81e088ebbce383462c72a614b564bf476cc4caec43f9b3178c30e474b7f69559,"4 functions, syntax checked"
+tests/test_synergies.py,.py,ec9129664ee32dafc5718ff5b4ec5443fe9e0302380a88e5e4954ee1f4a7d15b,"3 functions, syntax checked"
+tests/test_valuation.py,.py,d81806a6d9f1cb6e24db5aab894313fda7f6d71d4ad7947db026099944b51816,"7 functions, syntax checked"
+tests/test_wacc.py,.py,fcf9a5b87bf7872e047fa0412324ec33de21afaca4a93f0578b12f7a23ce637e,"3 functions, syntax checked"
+validation/__init__.py,.py,cc0cad56a521e3e35737ec90030cbc6e77e4d71fb7510a71555921a54029d75b,"0 functions, syntax checked"
+validation/cross_audit.py,.py,9e21fa6143c36d18fe6d769c3b9a2bc2f717d1af512a87a21e9910b8a0da31d0,"3 functions, syntax checked"
+validation/cross_book.mjs,.mjs,6b7bb5898464a633bc1da423eea0e2da6c170f9de1b0bdc5cdefc60c910fa8b0,file digest
+validation/cross_book.py,.py,8f2a018561f1056fb7cf3d7b2c18301380c46643fee1e1e99b8e25bcae958547,"0 functions, syntax checked"
+validation/end_inventory.py,.py,110b2e438037a7bcce7ecdbd0a613b8addd61dc13e092c3ad39fb8ae96178707,"0 functions, syntax checked"
+validation/equity_movements.csv,.csv,d13f1e2b926e6d03d2b5ec88d63198541b6e8ef824dfd4a3bd386e8d0b79f89d,"11 rows, widths {12: 11}"
+validation/final_report.py,.py,2053effefb128bacc43c5af1d455827835552564a040e65e3110a97a864b7511,"4 functions, syntax checked"
+validation/formula_inventory.py,.py,a17a90008e5a5b16e10ea28d32c9812a0bdbf9b20cd6d9a992231ac45d73a83f,"1 functions, syntax checked"
+validation/recalculate_excel.ps1,.ps1,8543b685b5d641f2c6caed3a81b3393b9107c33969fff31767c76c385576d10c,file digest
+validation/reconciliation.py,.py,d9b7d597e65a297dc08e3df6f18133622c3a528b0b773017d7cef3f8c8163e7b,"5 functions, syntax checked"
+validation/validation_config.py,.py,dda67c0e5815d8361d49156a9de1d95bfdcea245a0996c3b4a1e44fb0638730a,"0 functions, syntax checked"
+validation/validation_engine.py,.py,5d1eec18494f96e9d825a2f4227effeb3120d774e29b4e7a2a4f894c78594369,"1 functions, syntax checked"
+validation/validation_report.py,.py,af71dfcc86f510664460ec3b459a14f2411c281928001822faf62e54112a474d,"2 functions, syntax checked"
+verification/__init__.py,.py,8e65cd095f88e2c42c1cac66f6bb3ecdd6ce7d9d93288cb0359e04bb21d8d64d,"0 functions, syntax checked"
+verification/cap_review.csv,.csv,7bb31b5452fd40a06d62b3887716c028366c85c26d712bb458ed76ea72777559,"220 rows, widths {5: 220}"
+verification/cap_review.py,.py,244ada0d2222d4d0c3d7bf2276f9fe378a18e13ca6b91c594e1a100b769aa25e,"1 functions, syntax checked"
+verification/peer_review.csv,.csv,71e4d64d452ac83726f4000f3aeeb853c5e3ac8d840ed4c51e3af5892e08ca6e,"142 rows, widths {5: 142}"
+verification/register.mjs,.mjs,eb5267db5c72462120c88339585948672a15808f4e2a221d986ed606b06bd4a5,file digest
+verification/register.py,.py,07d1c53aea488e1ac6823ead36c6953d8c1412322fc54141129198b97c1b6ebb,"12 functions, syntax checked"
+verification/review.md,.md,e96cc3ea160013da7f5e04af8783932bd29ab604c31d3308a3e9757b3ae7b780,local links checked
+verification/wns_review.csv,.csv,8a006487151f188cd64aeff5310336b0dd7c62ce4570b10bf126889560877cc6,"233 rows, widths {6: 233}"

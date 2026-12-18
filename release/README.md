@@ -1,0 +1,92 @@
+# Capgemini–WNS: A Corporate Finance Case Study
+
+**A quantitative and strategic evaluation of Capgemini’s acquisition of WNS**
+
+At $76.50 per share, could Capgemini earn its required return on WNS? The base case supports $67.95 and implies a €330 million shortfall. The two closest listed peers suggest a higher value. This project examines which assumptions explain the difference.
+
+[Research paper](../release/Research.pdf) · [Excel model](../release/Acquisition.xlsx) · [Pitchbook](../release/Pitchbook.pptx) · [Board memo](../release/Board_memo.pdf) · [Portfolio case](../release/Portfolio.md)
+
+## Decision and counterargument
+
+| Measure | Result | Interpretation |
+|---|---:|---|
+| WNS standalone DCF | $53.29 | Base perpetual growth value per diluted proxy share |
+| Core and expanded peer EV/EBITDA indications | $80.67 / $52.96 | Two close peers versus five firms |
+| Midpoint buyer NPV | −€330.31m | Conditional on completion and the standalone base |
+| Maximum midpoint offer | $67.95 | Zero modeled buyer surplus |
+| Normalized EPS change | +4.74% / +7.69% | Before 2026 benefits and including 2027 benefits |
+| Positive NPV frequency | 12.14% | Central assumptions and 100,000 paths |
+
+The core peer midpoint and upside DCF can support the bid. The broader market sample and base cash flows suggest a lower price. The case depends most on sustainable operating performance, capital costs and whether recurring benefits actually reach the buyer. The reported frequency measures the chosen assumptions. It is not an empirical prediction.
+
+## Quick start
+
+Use the repository root and Python 3.10.11. The following commands use Windows PowerShell. Installation requires access to Python packages. Tests and the application use local evidence snapshots.
+
+~~~powershell
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe -m pip check
+.\.venv\Scripts\python.exe -m pytest -q
+.\.venv\Scripts\python.exe -m streamlit run app.py --server.address 127.0.0.1
+~~~
+
+Open http://127.0.0.1:8501. Start with Executive Overview, change an assumption, then compare cases in Interactive Deal Simulator. Save the CSV export before closing the session. See [deployment and controls](../docs/platform.md).
+
+In Excel, start with Decision. Control B2 selects the merger scenario. Inputs B5 changes the price. D_Drivers column C governs standalone operations. D_Sensitivity contains both two-way grids and reverse valuation. The base DCF feeds the merger even when a different merger case is selected. Risk results in the paper are frozen. Rerun the Python engine or application for stochastic sensitivities.
+
+## Architecture
+
+| Location | Purpose |
+|---|---|
+| [data/original](../data/original) | Curated standalone and deal evidence with dates, currencies and units |
+| [data/post](../data/post) | Later publications, expectations matrix and SHA-256 baseline |
+| [src](../src) | Historical extraction, valuation, merger, risk, UI adapters and publication code |
+| [outputs](../outputs) | Phase workbooks, formula ledger, CSV tables and central paths |
+| [app.py](../app.py) | Streamlit entry point for twelve research views |
+| [tests](../tests) | Accounting identities, numerical roots, simulation, AppTest and release comparisons |
+| [release](../release) | Research artifacts and editable source documents |
+
+## Method and data
+
+1. [Historical controls](../outputs/data_quality.md) preserve original signs, reporting units, US GAAP and IFRS differences. Trace each observation in the [source register](../outputs/source_register.csv).
+2. [Standalone DCF](../docs/valuation.md) uses the March year-end, a July-to-March stub and five full forecast years. Repair-net revenue drives growth. Gross revenue drives margins. The terminal model charges for reinvestment.
+3. [Relative valuation](../docs/relative.md) applies dated trailing metrics and separate forward and trailing deal proxies. The [peer source index](../data/original/relative/sources.csv) and [price observations](../data/original/relative/prices.csv) identify inputs.
+4. [Merger economics](../docs/merger.md) calendarize WNS, translate USD into EUR and model employee claims, integration costs, purchase accounting, cash sweeps and EPS. Buyer NPV prices incremental operating benefits once.
+5. [Risk engine](../docs/risk.md) uses NumPy and SciPy with seed 20250707, continuous triangular priors and discrete delays. Alternative dependence and uniform distributions test model risk.
+6. [Retrospective](../docs/retrospective.md) compares later disclosures through 15 December 2026 against the original model. The [matrix](../data/post/matrix.csv) separates incomplete evidence from below-expectation outcomes.
+
+Primary materials include the [WNS FY25 filing](https://www.sec.gov/Archives/edgar/data/1356570/000119312525118506/d897405d10k.htm), [Capgemini FY24 report](https://investors.capgemini.com/en/file/28667?download=1), [joint announcement](https://investors.capgemini.com/en/publication/capgemini-to-acquire-wns/), [transaction agreement](https://www.sec.gov/Archives/edgar/data/1356570/000119312525155862/d98718dex21.htm), [market register](../data/original/valuation_sources.csv) and [subsequent evidence](../data/post/sources.csv). Source documents retain their original ownership. The repository relies on curated observations rather than redistribution of complete issuer archives.
+
+## Replication and release
+
+Keep the frozen working tree byte-identical. Use a fresh copy with Git line-ending conversion disabled for integrity checks. Rebuilding Excel or serializing CSVs may change file bytes even if the values match. Never replace the original hashes to make a changed snapshot pass.
+
+~~~powershell
+.\.venv\Scripts\python.exe -c "from src.retrospective import verify; print(verify())"
+.\.venv\Scripts\python.exe -m src.retrospective
+.\.venv\Scripts\python.exe -m src.publication
+.\.venv\Scripts\python.exe -m src.pitch
+.\src\publish_excel.ps1
+.\src\render_release.ps1
+.\.venv\Scripts\python.exe -m pytest -q
+~~~
+
+The two PowerShell scripts require desktop Excel, Word and PowerPoint on Windows. Create the qa directory before export if absent. The optional visual review helper requires Poppler on PATH. Run python -m src.publication_review Research Board_memo Portfolio Pitchbook to make contact sheets. The publication scripts create the documents and model. The README is maintained separately.
+
+For a fresh numerical build use a **separate scratch copy** and follow the phase guides in order. Run python -m src.history, src.valuation, src.relative, src.merger and src.risk --draws 100000 as separate modules, with the corresponding native Excel verification scripts after workbook generation. Compare unrounded results against the archived CSVs. Do not use a rebuilt scratch tree as the original evidence freeze. The audit package includes Capgemini source PDFs for the independent comparison tests.
+
+## Scope and limitations
+
+This personal research project evaluates a single transaction using public disclosures and explicitly stated assumptions. Results are conditional on the model and are intended for research use.
+
+The March dilution proxy differs from the June transaction claim count. The exact award perimeter, static FX assumption, dated equity premium and sparse peer set limit precision. Realized WNS-only benefits were not established by the later group disclosures. Revised June 2026 purchase accounting was provisional. No 2027 target is treated as achieved. This educational case is an independent analysis.
+
+[Decision register](../ASSUMPTIONS.md) · [Bibliography](../SOURCES.md) · [Research protocol](../docs/methodology.md) · [Publication checks](../docs/publication.md)
+
+
+## Independent review edition
+
+Read [the audit report](../audit/REPORT.md) first. Qualified educational review only. This public edition verifies current files using the freeze and corrections manifests. Historical model copies and local backups are excluded. Use the audited ZIP for the raw files required by the challenger. Earlier archives and phase-specific workbooks predate the controls.
+
+Run from the extracted repository root with the pinned Python environment. Use python audit/recalculate.py for independent checks and python -m pytest -q for the full suite. On Windows with desktop Excel, run .\audit\excel.ps1 in PowerShell to check cycles and perturbations without saving. Native Excel publishing overwrites release/Acquisition.xlsx. Run it only in a separate copy. See audit/before.txt, audit/after.txt and audit/excel.txt for observed runs. An independent machine installation and full SEC transcription review remain outstanding.

@@ -1,0 +1,25 @@
+key,value,unit,source,description
+rf,0.0435,rate,T03,USD Treasury 10-year yield
+erp,0.0433,rate,E17,US implied equity risk premium
+service,0.92,beta,B25,H24 Business and consumer services
+tech,1.09,beta,B25,H30 Computer services
+tech_weight,0.30,rate,A,Computer services weight
+debt_weight,0.08,rate,A,Target debt to capital
+spread,0.0125,rate,A,Long-run debt spread anchored to W25 note 13
+cash_floor,0.03,rate,A,Operating cash to last annual revenue
+investments,156913,USD thousands,W25,Current investments balance sheet
+contingent,482,USD thousands,W25,Note 17 contingent liability
+issued,46396722,shares,W25,March issued shares balance sheet
+treasury,2800000,shares,W25,Treasury shares balance sheet
+awards,3234687,shares,W25,Item 12 equity compensation table total rights
+may,46416689,shares,W25,May 5 cover count
+weighted,45891262,shares,W25,FY25 diluted weighted average income statement
+guide_shares,44.9,million shares,G24,Adjusted FY26 diluted guidance
+guide_low,1352,USD millions,G24,FY26 net revenue low
+guide_high,1404,USD millions,G24,FY26 net revenue high
+offer,76.5,USD per share,A07,Transaction benchmark only
+bpo, -0.39,rate,I10,Q1 global BPO ACV year-on-year
+mult_service,16.754385344425835,x,M25,D23 Positive EBITDA companies
+mult_tech,14.291251634862933,x,M25,D29 Positive EBITDA companies
+note_rsus,3190697,shares,W25,Outstanding awards narrative
+impairment,30882,USD thousands,W25,FY24 intangible impairment income statement
